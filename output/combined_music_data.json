@@ -4098,6 +4098,22 @@
           }
         ],
         "assetbundleName": "an_0088_01"
+      },
+      {
+        "id": 2137,
+        "musicVocalType": "streaming_live",
+        "caption": "コネクトライブ(DAY2)ver.",
+        "characters": [
+          {
+            "characterType": "game_character",
+            "characterId": 10
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 16
+          }
+        ],
+        "assetbundleName": "cl_0088_01"
       }
     ]
   },
@@ -10207,6 +10223,30 @@
           }
         ],
         "assetbundleName": "an_0167_03"
+      },
+      {
+        "id": 2133,
+        "musicVocalType": "streaming_live",
+        "caption": "コネクトライブ(DAY1)ver.",
+        "characters": [
+          {
+            "characterType": "game_character",
+            "characterId": 25
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 10
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 11
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 16
+          }
+        ],
+        "assetbundleName": "cl_0167_01"
       }
     ]
   },
@@ -10878,6 +10918,46 @@
           }
         ],
         "assetbundleName": "vs_0175_01"
+      },
+      {
+        "id": 2134,
+        "musicVocalType": "streaming_live",
+        "caption": "コネクトライブ(DAY1/DAY2)ver.",
+        "characters": [
+          {
+            "characterType": "game_character",
+            "characterId": 23
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 25
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 4
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 6
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 10
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 11
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 16
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 19
+          }
+        ],
+        "assetbundleName": "cl_0175_01"
       }
     ]
   },
@@ -11415,6 +11495,22 @@
           }
         ],
         "assetbundleName": "an_0183_02"
+      },
+      {
+        "id": 2131,
+        "musicVocalType": "streaming_live",
+        "caption": "コネクトライブ(DAY1)ver.",
+        "characters": [
+          {
+            "characterType": "game_character",
+            "characterId": 11
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 16
+          }
+        ],
+        "assetbundleName": "cl_0183_01"
       }
     ]
   },
@@ -18033,6 +18129,22 @@
           }
         ],
         "assetbundleName": "an_0277_05"
+      },
+      {
+        "id": 2128,
+        "musicVocalType": "streaming_live",
+        "caption": "コネクトライブ(DAY1)ver.",
+        "characters": [
+          {
+            "characterType": "game_character",
+            "characterId": 10
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 19
+          }
+        ],
+        "assetbundleName": "cl_0277_01"
       }
     ]
   },
@@ -18278,6 +18390,22 @@
           }
         ],
         "assetbundleName": "an_0281_01"
+      },
+      {
+        "id": 2135,
+        "musicVocalType": "streaming_live",
+        "caption": "コネクトライブ(DAY2)ver.",
+        "characters": [
+          {
+            "characterType": "game_character",
+            "characterId": 25
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 6
+          }
+        ],
+        "assetbundleName": "cl_0281_01"
       }
     ]
   },
@@ -18788,6 +18916,30 @@
           }
         ],
         "assetbundleName": "an_0289_05"
+      },
+      {
+        "id": 2139,
+        "musicVocalType": "streaming_live",
+        "caption": "コネクトライブ(DAY2)ver.",
+        "characters": [
+          {
+            "characterType": "game_character",
+            "characterId": 25
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 4
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 16
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 19
+          }
+        ],
+        "assetbundleName": "cl_0289_01"
       }
     ]
   },
@@ -18915,6 +19067,22 @@
           }
         ],
         "assetbundleName": "se_0291_01"
+      },
+      {
+        "id": 2130,
+        "musicVocalType": "streaming_live",
+        "caption": "コネクトライブ(DAY1)ver.",
+        "characters": [
+          {
+            "characterType": "game_character",
+            "characterId": 23
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 25
+          }
+        ],
+        "assetbundleName": "cl_0291_01"
       }
     ]
   },
@@ -32804,6 +32972,22 @@
           }
         ],
         "assetbundleName": "vs_0519_01"
+      },
+      {
+        "id": 2136,
+        "musicVocalType": "streaming_live",
+        "caption": "コネクトライブ(DAY2)ver.",
+        "characters": [
+          {
+            "characterType": "game_character",
+            "characterId": 23
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 11
+          }
+        ],
+        "assetbundleName": "cl_0519_01"
       }
     ]
   },
@@ -36974,6 +37158,30 @@
           }
         ],
         "assetbundleName": "se_0586_01"
+      },
+      {
+        "id": 2140,
+        "musicVocalType": "streaming_live",
+        "caption": "コネクトライブ(DAY2)ver.",
+        "characters": [
+          {
+            "characterType": "game_character",
+            "characterId": 23
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 6
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 10
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 11
+          }
+        ],
+        "assetbundleName": "cl_0586_01"
       }
     ]
   },
@@ -37652,6 +37860,22 @@
           }
         ],
         "assetbundleName": "se_0601_01"
+      },
+      {
+        "id": 2129,
+        "musicVocalType": "streaming_live",
+        "caption": "コネクトライブ(DAY1)ver.",
+        "characters": [
+          {
+            "characterType": "game_character",
+            "characterId": 4
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 6
+          }
+        ],
+        "assetbundleName": "cl_0601_01"
       }
     ]
   },
@@ -37920,6 +38144,22 @@
           }
         ],
         "assetbundleName": "an_0606_02"
+      },
+      {
+        "id": 2138,
+        "musicVocalType": "streaming_live",
+        "caption": "コネクトライブ(DAY2)ver.",
+        "characters": [
+          {
+            "characterType": "game_character",
+            "characterId": 4
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 19
+          }
+        ],
+        "assetbundleName": "cl_0606_01"
       }
     ]
   },
@@ -44849,6 +45089,30 @@
           }
         ],
         "assetbundleName": "se_0751_01"
+      },
+      {
+        "id": 2132,
+        "musicVocalType": "streaming_live",
+        "caption": "コネクトライブ(DAY1)ver.",
+        "characters": [
+          {
+            "characterType": "game_character",
+            "characterId": 23
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 4
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 6
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 19
+          }
+        ],
+        "assetbundleName": "cl_0751_01"
       }
     ]
   },
@@ -46415,6 +46679,68 @@
           }
         ],
         "assetbundleName": "vs_0796_01"
+      }
+    ]
+  },
+  {
+    "id": 797,
+    "title": "ラプラスショコラ",
+    "creators": {
+      "creatorArtistId": 214,
+      "creatorArtistName": "Kai",
+      "lyricist": "Kai",
+      "composer": "Kai",
+      "arranger": "Kai"
+    },
+    "tags": [
+      "all",
+      "idol"
+    ],
+    "categories": [],
+    "songType": "cover",
+    "publishedAt": 1796104800000,
+    "releasedAt": 1707868800000,
+    "originalVideoLink": "https://www.youtube.com/watch?v=easT0DZDAs8&t",
+    "vocals": [
+      {
+        "id": 1354,
+        "musicVocalType": "original_song",
+        "caption": "バーチャル・シンガーver.",
+        "characters": [
+          {
+            "characterType": "game_character",
+            "characterId": 21
+          }
+        ],
+        "assetbundleName": "vs_0797_01"
+      },
+      {
+        "id": 2141,
+        "musicVocalType": "sekai",
+        "caption": "セカイver.",
+        "characters": [
+          {
+            "characterType": "game_character",
+            "characterId": 21
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 5
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 6
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 7
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 8
+          }
+        ],
+        "assetbundleName": "se_0797_01"
       }
     ]
   },
