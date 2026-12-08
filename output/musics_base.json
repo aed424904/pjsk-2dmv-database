@@ -1,19 +1,19 @@
 {
   "metadata": {
     "version": "1.0.0",
-    "generatedAt": "2026-12-07T06:07:01.632335",
+    "generatedAt": "2026-12-08T09:45:50.022961",
     "sources": [
       "sekai-master-db-diff-main/musics.json",
       "sekai-master-db-diff-main/musicTags.json",
       "sekai-master-db-diff-main/musicOriginals.json"
     ],
     "stats": {
-      "totalSongs": 747,
+      "totalSongs": 748,
       "songsWithOriginalVideoLink": 520,
       "unitBreakdown": {
         "Leo/need": 94,
         "MORE MORE JUMP!": 94,
-        "Vivid BAD SQUAD": 93,
+        "Vivid BAD SQUAD": 94,
         "Wonderlands x Showtime": 93,
         "25-ji, Nightcord de.": 92,
         "Virtual Singer": 482
@@ -18474,6 +18474,31 @@
         "Vivid BAD SQUAD"
       ],
       "originalVideoLink": "https://www.youtube.com/watch?v=L5t_TkogtDM"
+    },
+    {
+      "id": 769,
+      "seq": 2471801,
+      "title": "PERFECT GREEN。",
+      "pronunciation": "ぱーふぇくとぐりーん",
+      "lyricist": "A4。",
+      "composer": "A4。",
+      "arranger": "A4。",
+      "categories": [],
+      "publishedAt": "2026-12-09 22:05:00",
+      "releasedAt": "2026-12-09 00:00:00",
+      "isNewlyWrittenMusic": true,
+      "isFullLength": false,
+      "tags": [
+        "all",
+        "street"
+      ],
+      "unitTags": [
+        "street"
+      ],
+      "units": [
+        "Vivid BAD SQUAD"
+      ],
+      "originalVideoLink": null
     },
     {
       "id": 773,

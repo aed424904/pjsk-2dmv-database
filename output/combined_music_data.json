@@ -45976,6 +45976,76 @@
     ]
   },
   {
+    "id": 769,
+    "title": "PERFECT GREEN。",
+    "creators": {
+      "creatorArtistId": 175,
+      "creatorArtistName": "A4。",
+      "lyricist": "A4。",
+      "composer": "A4。",
+      "arranger": "A4。"
+    },
+    "tags": [
+      "all",
+      "street"
+    ],
+    "categories": [],
+    "songType": "original",
+    "publishedAt": 1796821500000,
+    "releasedAt": 1796774400000,
+    "originalVideoLink": null,
+    "vocals": [
+      {
+        "id": 1326,
+        "musicVocalType": "original_song",
+        "caption": "バーチャル・シンガーver.",
+        "characters": [
+          {
+            "characterType": "game_character",
+            "characterId": 22
+          },
+          {
+            "characterType": "outside_character",
+            "characterId": 9
+          },
+          {
+            "characterType": "outside_character",
+            "characterId": 46
+          }
+        ],
+        "assetbundleName": "vs_0769_01"
+      },
+      {
+        "id": 2142,
+        "musicVocalType": "sekai",
+        "caption": "セカイver.",
+        "characters": [
+          {
+            "characterType": "game_character",
+            "characterId": 12
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 22
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 9
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 10
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 11
+          }
+        ],
+        "assetbundleName": "se_0769_01"
+      }
+    ]
+  },
+  {
     "id": 773,
     "title": "ダーリン",
     "creators": {
