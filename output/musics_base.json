@@ -1,22 +1,22 @@
 {
   "metadata": {
     "version": "1.0.0",
-    "generatedAt": "2026-12-10T12:55:25.600919",
+    "generatedAt": "2026-12-11T13:37:36.883238",
     "sources": [
       "sekai-master-db-diff-main/musics.json",
       "sekai-master-db-diff-main/musicTags.json",
       "sekai-master-db-diff-main/musicOriginals.json"
     ],
     "stats": {
-      "totalSongs": 748,
-      "songsWithOriginalVideoLink": 520,
+      "totalSongs": 750,
+      "songsWithOriginalVideoLink": 521,
       "unitBreakdown": {
         "Leo/need": 94,
         "MORE MORE JUMP!": 94,
         "Vivid BAD SQUAD": 94,
-        "Wonderlands x Showtime": 93,
+        "Wonderlands x Showtime": 94,
         "25-ji, Nightcord de.": 92,
-        "Virtual Singer": 482
+        "Virtual Singer": 483
       }
     }
   },
@@ -18602,7 +18602,7 @@
     },
     {
       "id": 777,
-      "seq": 2171401,
+      "seq": 2271401,
       "title": "レグルス（REMIX）",
       "pronunciation": "れぐるす りみっくす",
       "lyricist": "ゆうゆ",
@@ -19337,6 +19337,56 @@
         "Leo/need"
       ],
       "originalVideoLink": "https://www.nicovideo.jp/watch/sm35330510?rf=nvpc&rp=watch&ra=share&rd=x"
+    },
+    {
+      "id": 837,
+      "seq": 1172001,
+      "title": "ミューテーション",
+      "pronunciation": "みゅーてーしょん",
+      "lyricist": "もくろ",
+      "composer": "もくろ",
+      "arranger": "もくろ",
+      "categories": [],
+      "publishedAt": "2026-12-14 15:00:00",
+      "releasedAt": "2026-08-21 00:00:00",
+      "isNewlyWrittenMusic": false,
+      "isFullLength": false,
+      "tags": [
+        "all",
+        "vocaloid"
+      ],
+      "unitTags": [
+        "vocaloid"
+      ],
+      "units": [
+        "Virtual Singer"
+      ],
+      "originalVideoLink": "https://youtu.be/cWWrWLTQyE8?si=jIOZ6oqmUwo34Wdh"
+    },
+    {
+      "id": 841,
+      "seq": 2571901,
+      "title": "ダンサーインザバニー",
+      "pronunciation": "だんさーいんざばにー",
+      "lyricist": "宮守文学",
+      "composer": "宮守文学",
+      "arranger": "宮守文学",
+      "categories": [],
+      "publishedAt": "2026-12-11 15:00:00",
+      "releasedAt": "2026-12-11 00:00:00",
+      "isNewlyWrittenMusic": true,
+      "isFullLength": false,
+      "tags": [
+        "all",
+        "theme_park"
+      ],
+      "unitTags": [
+        "theme_park"
+      ],
+      "units": [
+        "Wonderlands x Showtime"
+      ],
+      "originalVideoLink": null
     }
   ]
 }
