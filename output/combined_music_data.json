@@ -42518,6 +42518,30 @@
           }
         ],
         "assetbundleName": "se_0695_01"
+      },
+      {
+        "id": 2143,
+        "musicVocalType": "another_vocal",
+        "caption": "アナザーボーカルver.",
+        "characters": [
+          {
+            "characterType": "game_character",
+            "characterId": 2
+          }
+        ],
+        "assetbundleName": "an_0695_01"
+      },
+      {
+        "id": 2144,
+        "musicVocalType": "another_vocal",
+        "caption": "アナザーボーカルver.",
+        "characters": [
+          {
+            "characterType": "game_character",
+            "characterId": 24
+          }
+        ],
+        "assetbundleName": "an_0695_02"
       }
     ]
   },
@@ -44430,6 +44454,30 @@
           }
         ],
         "assetbundleName": "se_0735_01"
+      },
+      {
+        "id": 2145,
+        "musicVocalType": "another_vocal",
+        "caption": "アナザーボーカルver.",
+        "characters": [
+          {
+            "characterType": "game_character",
+            "characterId": 16
+          }
+        ],
+        "assetbundleName": "an_0735_01"
+      },
+      {
+        "id": 2146,
+        "musicVocalType": "another_vocal",
+        "caption": "アナザーボーカルver.",
+        "characters": [
+          {
+            "characterType": "game_character",
+            "characterId": 25
+          }
+        ],
+        "assetbundleName": "an_0735_02"
       }
     ]
   },
@@ -47525,6 +47573,102 @@
           }
         ],
         "assetbundleName": "se_0830_01"
+      }
+    ]
+  },
+  {
+    "id": 837,
+    "title": "ミューテーション",
+    "creators": {
+      "creatorArtistId": 354,
+      "creatorArtistName": "もくろ",
+      "lyricist": "もくろ",
+      "composer": "もくろ",
+      "arranger": "もくろ"
+    },
+    "tags": [
+      "all",
+      "vocaloid"
+    ],
+    "categories": [],
+    "songType": "cover",
+    "publishedAt": 1797228000000,
+    "releasedAt": 1787270400000,
+    "originalVideoLink": "https://youtu.be/cWWrWLTQyE8?si=jIOZ6oqmUwo34Wdh",
+    "vocals": [
+      {
+        "id": 1881,
+        "musicVocalType": "original_song",
+        "caption": "バーチャル・シンガーver.",
+        "characters": [
+          {
+            "characterType": "game_character",
+            "characterId": 21
+          }
+        ],
+        "assetbundleName": "vs_0837_01"
+      }
+    ]
+  },
+  {
+    "id": 841,
+    "title": "ダンサーインザバニー",
+    "creators": {
+      "creatorArtistId": 221,
+      "creatorArtistName": "宮守文学",
+      "lyricist": "宮守文学",
+      "composer": "宮守文学",
+      "arranger": "宮守文学"
+    },
+    "tags": [
+      "all",
+      "theme_park"
+    ],
+    "categories": [],
+    "songType": "original",
+    "publishedAt": 1796968800000,
+    "releasedAt": 1796947200000,
+    "originalVideoLink": null,
+    "vocals": [
+      {
+        "id": 1885,
+        "musicVocalType": "original_song",
+        "caption": "バーチャル・シンガーver.",
+        "characters": [
+          {
+            "characterType": "game_character",
+            "characterId": 21
+          }
+        ],
+        "assetbundleName": "vs_0841_01"
+      },
+      {
+        "id": 2147,
+        "musicVocalType": "sekai",
+        "caption": "セカイver.",
+        "characters": [
+          {
+            "characterType": "game_character",
+            "characterId": 16
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 26
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 13
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 14
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 15
+          }
+        ],
+        "assetbundleName": "se_0841_01"
       }
     ]
   }
