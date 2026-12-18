@@ -35382,6 +35382,18 @@
         "assetbundleName": "se_0559_01"
       },
       {
+        "id": 2054,
+        "musicVocalType": "another_vocal",
+        "caption": "アナザーボーカルver.",
+        "characters": [
+          {
+            "characterType": "game_character",
+            "characterId": 4
+          }
+        ],
+        "assetbundleName": "an_0559_02"
+      },
+      {
         "id": 2111,
         "musicVocalType": "streaming_live",
         "caption": "コネクトライブ(DAY2)ver.",
@@ -43825,6 +43837,54 @@
           }
         ],
         "assetbundleName": "cl_0723_01"
+      },
+      {
+        "id": 2148,
+        "musicVocalType": "another_vocal",
+        "caption": "アナザーボーカルver.",
+        "characters": [
+          {
+            "characterType": "game_character",
+            "characterId": 17
+          }
+        ],
+        "assetbundleName": "an_0723_01"
+      },
+      {
+        "id": 2149,
+        "musicVocalType": "another_vocal",
+        "caption": "アナザーボーカルver.",
+        "characters": [
+          {
+            "characterType": "game_character",
+            "characterId": 18
+          }
+        ],
+        "assetbundleName": "an_0723_02"
+      },
+      {
+        "id": 2150,
+        "musicVocalType": "another_vocal",
+        "caption": "アナザーボーカルver.",
+        "characters": [
+          {
+            "characterType": "game_character",
+            "characterId": 19
+          }
+        ],
+        "assetbundleName": "an_0723_03"
+      },
+      {
+        "id": 2151,
+        "musicVocalType": "another_vocal",
+        "caption": "アナザーボーカルver.",
+        "characters": [
+          {
+            "characterType": "game_character",
+            "characterId": 20
+          }
+        ],
+        "assetbundleName": "an_0723_04"
       }
     ]
   },
