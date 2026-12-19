@@ -1,10 +1,10 @@
 {
   "metadata": {
     "version": "2.2.0",
-    "generatedAt": "2026-12-18T03:53:55.954646",
+    "generatedAt": "2026-12-19T03:49:29.303350",
     "sources": [
-      "YouTube Snapshot (官方 2DMV Playlist (playlist_official_2dmv_20261218_035350.json))",
-      "YouTube Snapshot (书下曲本家 MV Playlist (playlist_commissioned_original_mv_20261218_035351.json))",
+      "YouTube Snapshot (官方 2DMV Playlist (playlist_official_2dmv_20261219_034925.json))",
+      "YouTube Snapshot (书下曲本家 MV Playlist (playlist_commissioned_original_mv_20261219_034926.json))",
       "Sekai Viewer musics.json",
       "Sekai Viewer musicTag.json",
       "output/musics_base.json",
@@ -96,7 +96,7 @@
             "high": ""
           },
           "playlistPosition": 0,
-          "viewCount": 368000,
+          "viewCount": 431000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -241,7 +241,7 @@
             "high": ""
           },
           "playlistPosition": 1,
-          "viewCount": 588000,
+          "viewCount": 612000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -300,7 +300,7 @@
             "high": ""
           },
           "playlistPosition": 0,
-          "viewCount": 54000,
+          "viewCount": 59000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -458,7 +458,7 @@
             "high": ""
           },
           "playlistPosition": 2,
-          "viewCount": 473000,
+          "viewCount": 478000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -933,7 +933,7 @@
             "high": ""
           },
           "playlistPosition": 3,
-          "viewCount": 458000,
+          "viewCount": 460000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -1236,7 +1236,7 @@
             "high": ""
           },
           "playlistPosition": 7,
-          "viewCount": 621000,
+          "viewCount": 624000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -1440,7 +1440,7 @@
             "high": ""
           },
           "playlistPosition": 7,
-          "viewCount": 577000,
+          "viewCount": 579000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -1604,7 +1604,7 @@
             "high": ""
           },
           "playlistPosition": 9,
-          "viewCount": 891000,
+          "viewCount": 893000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -1808,7 +1808,7 @@
             "high": ""
           },
           "playlistPosition": 10,
-          "viewCount": 617000,
+          "viewCount": 619000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -2218,7 +2218,7 @@
             "high": ""
           },
           "playlistPosition": 12,
-          "viewCount": 876000,
+          "viewCount": 878000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -3166,7 +3166,7 @@
             "high": ""
           },
           "playlistPosition": 8,
-          "viewCount": 399000,
+          "viewCount": 400000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -3324,7 +3324,7 @@
             "high": ""
           },
           "playlistPosition": 18,
-          "viewCount": 279000,
+          "viewCount": 280000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -3469,7 +3469,7 @@
             "high": ""
           },
           "playlistPosition": 19,
-          "viewCount": 387000,
+          "viewCount": 388000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -3688,7 +3688,7 @@
             "high": ""
           },
           "playlistPosition": 20,
-          "viewCount": 648000,
+          "viewCount": 650000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -4058,7 +4058,7 @@
             "high": ""
           },
           "playlistPosition": 22,
-          "viewCount": 2000000,
+          "viewCount": 2100000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -4117,7 +4117,7 @@
             "high": ""
           },
           "playlistPosition": 11,
-          "viewCount": 684000,
+          "viewCount": 685000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -4424,7 +4424,7 @@
             "high": ""
           },
           "playlistPosition": 24,
-          "viewCount": 749000,
+          "viewCount": 752000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -4641,7 +4641,7 @@
             "high": ""
           },
           "playlistPosition": 25,
-          "viewCount": 938000,
+          "viewCount": 940000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -4792,7 +4792,7 @@
             "high": ""
           },
           "playlistPosition": 26,
-          "viewCount": 870000,
+          "viewCount": 872000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -5074,7 +5074,7 @@
             "high": ""
           },
           "playlistPosition": 15,
-          "viewCount": 204000,
+          "viewCount": 205000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -5837,7 +5837,7 @@
             "high": ""
           },
           "playlistPosition": 31,
-          "viewCount": 588000,
+          "viewCount": 589000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -5896,7 +5896,7 @@
             "high": ""
           },
           "playlistPosition": 16,
-          "viewCount": 177000,
+          "viewCount": 178000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -6939,7 +6939,7 @@
             "high": ""
           },
           "playlistPosition": 37,
-          "viewCount": 775000,
+          "viewCount": 777000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -6998,7 +6998,7 @@
             "high": ""
           },
           "playlistPosition": 22,
-          "viewCount": 113000,
+          "viewCount": 114000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -7156,7 +7156,7 @@
             "high": ""
           },
           "playlistPosition": 38,
-          "viewCount": 4800000,
+          "viewCount": 4900000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -7446,7 +7446,7 @@
             "high": ""
           },
           "playlistPosition": 40,
-          "viewCount": 584000,
+          "viewCount": 585000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -7810,7 +7810,7 @@
             "high": ""
           },
           "playlistPosition": 42,
-          "viewCount": 904000,
+          "viewCount": 906000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -8391,7 +8391,7 @@
             "high": ""
           },
           "playlistPosition": 45,
-          "viewCount": 581000,
+          "viewCount": 582000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -8969,7 +8969,7 @@
             "high": ""
           },
           "playlistPosition": 20,
-          "viewCount": 92000,
+          "viewCount": 93000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -9127,7 +9127,7 @@
             "high": ""
           },
           "playlistPosition": 50,
-          "viewCount": 802000,
+          "viewCount": 803000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -10943,7 +10943,7 @@
             "high": ""
           },
           "playlistPosition": 37,
-          "viewCount": 986000,
+          "viewCount": 987000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -11260,7 +11260,7 @@
             "high": ""
           },
           "playlistPosition": 61,
-          "viewCount": 786000,
+          "viewCount": 787000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -11462,7 +11462,7 @@
             "high": ""
           },
           "playlistPosition": 62,
-          "viewCount": 935000,
+          "viewCount": 937000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -12377,7 +12377,7 @@
             "high": ""
           },
           "playlistPosition": 68,
-          "viewCount": 832000,
+          "viewCount": 833000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -12524,7 +12524,7 @@
             "high": ""
           },
           "playlistPosition": 69,
-          "viewCount": 1700000,
+          "viewCount": 1800000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -12583,7 +12583,7 @@
             "high": ""
           },
           "playlistPosition": 32,
-          "viewCount": 636000,
+          "viewCount": 637000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -13021,7 +13021,7 @@
             "high": ""
           },
           "playlistPosition": 41,
-          "viewCount": 711000,
+          "viewCount": 712000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -13181,7 +13181,7 @@
             "high": ""
           },
           "playlistPosition": 72,
-          "viewCount": 871000,
+          "viewCount": 872000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -13821,7 +13821,7 @@
             "high": ""
           },
           "playlistPosition": 45,
-          "viewCount": 571000,
+          "viewCount": 572000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -15302,7 +15302,7 @@
             "high": ""
           },
           "playlistPosition": 83,
-          "viewCount": 513000,
+          "viewCount": 514000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -16352,7 +16352,7 @@
             "high": ""
           },
           "playlistPosition": 89,
-          "viewCount": 6300000,
+          "viewCount": 6400000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -17078,7 +17078,7 @@
             "high": ""
           },
           "playlistPosition": 95,
-          "viewCount": 600000,
+          "viewCount": 601000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -17517,7 +17517,7 @@
             "high": ""
           },
           "playlistPosition": 98,
-          "viewCount": 723000,
+          "viewCount": 724000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -19000,7 +19000,7 @@
             "high": ""
           },
           "playlistPosition": 28,
-          "viewCount": 623000,
+          "viewCount": 624000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -23171,7 +23171,7 @@
             "high": ""
           },
           "playlistPosition": 61,
-          "viewCount": 969000,
+          "viewCount": 970000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -23686,7 +23686,7 @@
             "high": ""
           },
           "playlistPosition": 71,
-          "viewCount": 811000,
+          "viewCount": 812000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -27377,7 +27377,7 @@
             "high": ""
           },
           "playlistPosition": 153,
-          "viewCount": 502000,
+          "viewCount": 503000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -34120,7 +34120,7 @@
             "high": ""
           },
           "playlistPosition": 192,
-          "viewCount": 606000,
+          "viewCount": 607000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -38733,7 +38733,7 @@
             "high": ""
           },
           "playlistPosition": 129,
-          "viewCount": 966000,
+          "viewCount": 967000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -49405,7 +49405,7 @@
             "high": ""
           },
           "playlistPosition": 1,
-          "viewCount": 253000,
+          "viewCount": 256000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -49547,7 +49547,7 @@
             "high": ""
           },
           "playlistPosition": 2,
-          "viewCount": 357000,
+          "viewCount": 358000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -49687,7 +49687,7 @@
             "high": ""
           },
           "playlistPosition": 4,
-          "viewCount": 806000,
+          "viewCount": 809000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -49842,7 +49842,7 @@
             "high": ""
           },
           "playlistPosition": 5,
-          "viewCount": 784000,
+          "viewCount": 788000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -50133,7 +50133,7 @@
             "high": ""
           },
           "playlistPosition": 23,
-          "viewCount": 472000,
+          "viewCount": 473000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -51749,7 +51749,7 @@
             "high": ""
           },
           "playlistPosition": 69,
-          "viewCount": 818000,
+          "viewCount": 819000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -52830,7 +52830,7 @@
             "high": ""
           },
           "playlistPosition": 81,
-          "viewCount": 447000,
+          "viewCount": 448000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -55577,7 +55577,7 @@
             "high": ""
           },
           "playlistPosition": 131,
-          "viewCount": 823000,
+          "viewCount": 824000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -55722,7 +55722,7 @@
             "high": ""
           },
           "playlistPosition": 137,
-          "viewCount": 4500000,
+          "viewCount": 4600000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
