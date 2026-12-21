@@ -1,22 +1,22 @@
 {
   "metadata": {
     "version": "1.0.0",
-    "generatedAt": "2026-12-20T03:37:10.776015",
+    "generatedAt": "2026-12-21T03:55:33.962240",
     "sources": [
       "sekai-master-db-diff-main/musics.json",
       "sekai-master-db-diff-main/musicTags.json",
       "sekai-master-db-diff-main/musicOriginals.json"
     ],
     "stats": {
-      "totalSongs": 750,
-      "songsWithOriginalVideoLink": 521,
+      "totalSongs": 751,
+      "songsWithOriginalVideoLink": 522,
       "unitBreakdown": {
         "Leo/need": 94,
         "MORE MORE JUMP!": 94,
         "Vivid BAD SQUAD": 94,
         "Wonderlands x Showtime": 94,
         "25-ji, Nightcord de.": 92,
-        "Virtual Singer": 483
+        "Virtual Singer": 484
       }
     }
   },
@@ -18624,6 +18624,31 @@
         "Virtual Singer"
       ],
       "originalVideoLink": "https://www.youtube.com/watch?v=NgDAc8F4yEA"
+    },
+    {
+      "id": 778,
+      "seq": 2372101,
+      "title": "キラー（REMIX）",
+      "pronunciation": "きらー りみっくす",
+      "lyricist": "夏代孝明",
+      "composer": "夏代孝明",
+      "arranger": "cosMo@暴走P",
+      "categories": [],
+      "publishedAt": "2026-12-21 15:00:00",
+      "releasedAt": "2026-10-03 00:00:00",
+      "isNewlyWrittenMusic": true,
+      "isFullLength": false,
+      "tags": [
+        "all",
+        "vocaloid"
+      ],
+      "unitTags": [
+        "vocaloid"
+      ],
+      "units": [
+        "Virtual Singer"
+      ],
+      "originalVideoLink": "https://www.youtube.com/watch?v=L6afm5zRaxA"
     },
     {
       "id": 782,
