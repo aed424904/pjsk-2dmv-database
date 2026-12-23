@@ -1,10 +1,10 @@
 {
   "metadata": {
     "version": "2.2.0",
-    "generatedAt": "2026-12-22T05:30:23.783899",
+    "generatedAt": "2026-12-23T04:44:52.263195",
     "sources": [
-      "YouTube Snapshot (官方 2DMV Playlist (playlist_official_2dmv_20261222_053019.json))",
-      "YouTube Snapshot (书下曲本家 MV Playlist (playlist_commissioned_original_mv_20261222_053021.json))",
+      "YouTube Snapshot (官方 2DMV Playlist (playlist_official_2dmv_20261223_044448.json))",
+      "YouTube Snapshot (书下曲本家 MV Playlist (playlist_commissioned_original_mv_20261223_044449.json))",
       "Sekai Viewer musics.json",
       "Sekai Viewer musicTag.json",
       "output/musics_base.json",
@@ -21,9 +21,9 @@
         "original_mv": 179
       },
       "unitBreakdown": {
+        "Vivid BAD SQUAD": 61,
         "ワンダショ": 60,
         "25時、ナイトコードで。": 63,
-        "Vivid BAD SQUAD": 61,
         "MORE MORE JUMP!": 60,
         "Leo/need": 59,
         "Virtual Singer": 155
@@ -31,6 +31,151 @@
     }
   },
   "songs": [
+    {
+      "id": "song_シャンティ",
+      "sekaiMusicId": 276,
+      "title": "シャンティ",
+      "titleJp": "シャンティ",
+      "titleRomaji": null,
+      "titleEn": null,
+      "aliases": [],
+      "creators": {},
+      "classification": {
+        "units": [
+          "Vivid BAD SQUAD"
+        ],
+        "virtualSingers": [
+          "KAITO"
+        ],
+        "category": "cover",
+        "mvType": "mv",
+        "tags": [
+          "游戏3D MV",
+          "官方MV",
+          "Vivid BAD SQUAD",
+          "KAITO"
+        ]
+      },
+      "dates": {
+        "sekaiReleaseDate": null,
+        "youtubeUploadDate": null,
+        "originalReleaseDate": null
+      },
+      "gameData": {
+        "difficulty": {
+          "easy": null,
+          "normal": null,
+          "hard": null,
+          "expert": null,
+          "master": null
+        },
+        "duration": null,
+        "bpm": null,
+        "publishedAt": "2023-05-19 15:00:00"
+      },
+      "videos": [
+        {
+          "type": "official_2dmv",
+          "variant": "unit_version",
+          "version": {
+            "base": "sekai",
+            "special": [],
+            "label": "Vivid BAD SQUAD",
+            "source": "manual_override"
+          },
+          "videoId": "V1ayatLU4zQ",
+          "url": "https://www.youtube.com/watch?v=V1ayatLU4zQ",
+          "title": "シャンティ / Vivid BAD SQUAD × KAITO",
+          "description": "",
+          "channelTitle": "プロジェクトセカイ カラフルステージ! feat. 初音ミク",
+          "channelId": "UCdMGYXL38w6htx6Yf9YJa-w",
+          "uploadDate": "",
+          "thumbnails": {
+            "default": "",
+            "medium": "",
+            "high": ""
+          },
+          "playlistPosition": 0,
+          "viewCount": 150000,
+          "likeCount": 0,
+          "sourceKey": "official_2dmv",
+          "sourceName": "官方 2DMV Playlist",
+          "sourceKind": "playlist",
+          "sourceUrl": "https://www.youtube.com/playlist?list=PLiFNg5fXiX32G3fNBC7U02t19zVkHAmdD",
+          "staff": {
+            "illustrators": [],
+            "pvCreators": [],
+            "otherRoles": {
+              "illustrationAnimation": [],
+              "lyricDesign": [],
+              "animation": [],
+              "design": [],
+              "cg3d": [],
+              "direction": [],
+              "storyboard": [],
+              "compositing": [],
+              "editing": [],
+              "production": [],
+              "productionSupport": [],
+              "lyricist": [],
+              "composer": [],
+              "arranger": [],
+              "vocalist": [],
+              "musician": [],
+              "mixing": [],
+              "mastering": [],
+              "vocalEdit": [],
+              "musicProduction": [],
+              "unknown": []
+            },
+            "contributors": [],
+            "unparsedLines": [],
+            "unknownRoleLines": []
+          }
+        }
+      ],
+      "staffSummary": {
+        "illustrators": [],
+        "pvCreators": [],
+        "otherRoles": {
+          "illustrationAnimation": [],
+          "lyricDesign": [],
+          "animation": [],
+          "design": [],
+          "cg3d": [],
+          "direction": [],
+          "storyboard": [],
+          "compositing": [],
+          "editing": [],
+          "production": [],
+          "productionSupport": [],
+          "lyricist": [],
+          "composer": [],
+          "arranger": [],
+          "vocalist": [],
+          "musician": [],
+          "mixing": [],
+          "mastering": [],
+          "vocalEdit": [],
+          "musicProduction": [],
+          "unknown": []
+        },
+        "allContributors": []
+      },
+      "performerSummary": {
+        "performers": []
+      },
+      "videoVersionSummary": {
+        "bases": [
+          "sekai"
+        ],
+        "special": [],
+        "labels": [
+          "Vivid BAD SQUAD",
+          "游戏3D MV"
+        ]
+      }
+    },
     {
       "id": "song_ダンサーインザバニー",
       "sekaiMusicId": 841,
@@ -95,8 +240,8 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 0,
-          "viewCount": 380000,
+          "playlistPosition": 1,
+          "viewCount": 431000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -240,8 +385,8 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 1,
-          "viewCount": 582000,
+          "playlistPosition": 2,
+          "viewCount": 618000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -385,8 +530,8 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 2,
-          "viewCount": 680000,
+          "playlistPosition": 3,
+          "viewCount": 700000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -445,7 +590,7 @@
             "high": ""
           },
           "playlistPosition": 1,
-          "viewCount": 67000,
+          "viewCount": 69000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -602,8 +747,8 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 3,
-          "viewCount": 495000,
+          "playlistPosition": 4,
+          "viewCount": 500000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -747,7 +892,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 4,
+          "playlistPosition": 5,
           "viewCount": 1200000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -874,7 +1019,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 5,
+          "playlistPosition": 6,
           "viewCount": 1500000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -1018,7 +1163,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 6,
+          "playlistPosition": 7,
           "viewCount": 1200000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -1078,7 +1223,7 @@
             "high": ""
           },
           "playlistPosition": 4,
-          "viewCount": 466000,
+          "viewCount": 468000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -1235,7 +1380,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 7,
+          "playlistPosition": 8,
           "viewCount": 1200000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -1380,8 +1525,8 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 8,
-          "viewCount": 633000,
+          "playlistPosition": 9,
+          "viewCount": 636000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -1525,7 +1670,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 9,
+          "playlistPosition": 10,
           "viewCount": 1600000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -1585,7 +1730,7 @@
             "high": ""
           },
           "playlistPosition": 8,
-          "viewCount": 584000,
+          "viewCount": 585000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -1748,8 +1893,8 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 10,
-          "viewCount": 901000,
+          "playlistPosition": 11,
+          "viewCount": 903000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -1807,7 +1952,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 204,
+          "playlistPosition": 205,
           "viewCount": 5600000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -1952,8 +2097,8 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 11,
-          "viewCount": 625000,
+          "playlistPosition": 12,
+          "viewCount": 627000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -2011,8 +2156,8 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 49,
-          "viewCount": 924000,
+          "playlistPosition": 50,
+          "viewCount": 925000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -2158,7 +2303,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 12,
+          "playlistPosition": 13,
           "viewCount": 1700000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -2217,7 +2362,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 120,
+          "playlistPosition": 121,
           "viewCount": 3400000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -2362,8 +2507,8 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 13,
-          "viewCount": 881000,
+          "playlistPosition": 14,
+          "viewCount": 882000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -2506,7 +2651,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 14,
+          "playlistPosition": 15,
           "viewCount": 3000000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -2648,7 +2793,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 15,
+          "playlistPosition": 16,
           "viewCount": 2600000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -2795,7 +2940,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 16,
+          "playlistPosition": 17,
           "viewCount": 1500000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -3022,7 +3167,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 17,
+          "playlistPosition": 18,
           "viewCount": 1400000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -3251,7 +3396,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 18,
+          "playlistPosition": 19,
           "viewCount": 2600000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -3468,7 +3613,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 19,
+          "playlistPosition": 20,
           "viewCount": 283000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -3613,8 +3758,8 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 20,
-          "viewCount": 392000,
+          "playlistPosition": 21,
+          "viewCount": 394000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -3832,8 +3977,8 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 21,
-          "viewCount": 658000,
+          "playlistPosition": 22,
+          "viewCount": 660000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -4049,7 +4194,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 22,
+          "playlistPosition": 23,
           "viewCount": 1200000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -4202,7 +4347,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 23,
+          "playlistPosition": 24,
           "viewCount": 2100000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -4262,7 +4407,7 @@
             "high": ""
           },
           "playlistPosition": 12,
-          "viewCount": 690000,
+          "viewCount": 691000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -4421,8 +4566,8 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 24,
-          "viewCount": 370000,
+          "playlistPosition": 25,
+          "viewCount": 371000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -4568,8 +4713,8 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 25,
-          "viewCount": 758000,
+          "playlistPosition": 26,
+          "viewCount": 761000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -4785,8 +4930,8 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 26,
-          "viewCount": 947000,
+          "playlistPosition": 27,
+          "viewCount": 949000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -4936,8 +5081,8 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 27,
-          "viewCount": 881000,
+          "playlistPosition": 28,
+          "viewCount": 884000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -4996,7 +5141,7 @@
             "high": ""
           },
           "playlistPosition": 15,
-          "viewCount": 140000,
+          "viewCount": 141000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -5159,7 +5304,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 28,
+          "playlistPosition": 29,
           "viewCount": 1500000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -5386,7 +5531,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 29,
+          "playlistPosition": 30,
           "viewCount": 1800000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -5617,7 +5762,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 30,
+          "playlistPosition": 31,
           "viewCount": 1300000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -5677,7 +5822,7 @@
             "high": ""
           },
           "playlistPosition": 20,
-          "viewCount": 265000,
+          "viewCount": 266000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -5834,7 +5979,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 31,
+          "playlistPosition": 32,
           "viewCount": 1400000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -5981,8 +6126,8 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 32,
-          "viewCount": 593000,
+          "playlistPosition": 33,
+          "viewCount": 594000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -6041,7 +6186,7 @@
             "high": ""
           },
           "playlistPosition": 17,
-          "viewCount": 178000,
+          "viewCount": 179000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -6210,7 +6355,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 33,
+          "playlistPosition": 34,
           "viewCount": 1600000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -6425,7 +6570,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 34,
+          "playlistPosition": 35,
           "viewCount": 3500000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -6646,7 +6791,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 35,
+          "playlistPosition": 36,
           "viewCount": 2500000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -6791,7 +6936,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 36,
+          "playlistPosition": 37,
           "viewCount": 5700000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -6936,7 +7081,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 37,
+          "playlistPosition": 38,
           "viewCount": 1100000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -7083,8 +7228,8 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 38,
-          "viewCount": 781000,
+          "playlistPosition": 39,
+          "viewCount": 782000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -7300,7 +7445,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 39,
+          "playlistPosition": 40,
           "viewCount": 4900000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -7445,7 +7590,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 40,
+          "playlistPosition": 41,
           "viewCount": 1500000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -7590,8 +7735,8 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 41,
-          "viewCount": 587000,
+          "playlistPosition": 42,
+          "viewCount": 588000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -7735,7 +7880,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 42,
+          "playlistPosition": 43,
           "viewCount": 1100000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -7795,7 +7940,7 @@
             "high": ""
           },
           "playlistPosition": 27,
-          "viewCount": 251000,
+          "viewCount": 252000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -7954,8 +8099,8 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 43,
-          "viewCount": 910000,
+          "playlistPosition": 44,
+          "viewCount": 911000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -8173,7 +8318,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 44,
+          "playlistPosition": 45,
           "viewCount": 2900000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -8318,7 +8463,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 45,
+          "playlistPosition": 46,
           "viewCount": 396000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -8535,8 +8680,8 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 46,
-          "viewCount": 583000,
+          "playlistPosition": 47,
+          "viewCount": 584000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -8686,8 +8831,8 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 47,
-          "viewCount": 7900000,
+          "playlistPosition": 48,
+          "viewCount": 8000000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -8907,7 +9052,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 48,
+          "playlistPosition": 49,
           "viewCount": 469000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -9054,7 +9199,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 50,
+          "playlistPosition": 51,
           "viewCount": 1400000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -9271,7 +9416,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 51,
+          "playlistPosition": 52,
           "viewCount": 806000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -9488,7 +9633,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 52,
+          "playlistPosition": 53,
           "viewCount": 2000000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -9709,7 +9854,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 53,
+          "playlistPosition": 54,
           "viewCount": 1200000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -9926,7 +10071,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 54,
+          "playlistPosition": 55,
           "viewCount": 1700000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -10073,7 +10218,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 55,
+          "playlistPosition": 56,
           "viewCount": 2300000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -10292,7 +10437,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 56,
+          "playlistPosition": 57,
           "viewCount": 1400000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -10437,7 +10582,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 57,
+          "playlistPosition": 58,
           "viewCount": 2600000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -10656,7 +10801,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 58,
+          "playlistPosition": 59,
           "viewCount": 1100000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -10873,7 +11018,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 59,
+          "playlistPosition": 60,
           "viewCount": 1400000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -11028,7 +11173,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 60,
+          "playlistPosition": 61,
           "viewCount": 2100000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -11088,7 +11233,7 @@
             "high": ""
           },
           "playlistPosition": 38,
-          "viewCount": 990000,
+          "viewCount": 991000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -11255,7 +11400,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 61,
+          "playlistPosition": 62,
           "viewCount": 1500000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -11404,8 +11549,8 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 62,
-          "viewCount": 789000,
+          "playlistPosition": 63,
+          "viewCount": 790000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -11606,8 +11751,8 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 63,
-          "viewCount": 940000,
+          "playlistPosition": 64,
+          "viewCount": 942000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -11735,7 +11880,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 64,
+          "playlistPosition": 65,
           "viewCount": 1100000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -11879,7 +12024,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 65,
+          "playlistPosition": 66,
           "viewCount": 3800000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -12009,7 +12154,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 66,
+          "playlistPosition": 67,
           "viewCount": 2800000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -12155,7 +12300,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 67,
+          "playlistPosition": 68,
           "viewCount": 2800000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -12215,7 +12360,7 @@
             "high": ""
           },
           "playlistPosition": 43,
-          "viewCount": 382000,
+          "viewCount": 383000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -12376,7 +12521,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 68,
+          "playlistPosition": 69,
           "viewCount": 2400000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -12521,7 +12666,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 69,
+          "playlistPosition": 70,
           "viewCount": 835000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -12668,7 +12813,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 70,
+          "playlistPosition": 71,
           "viewCount": 1800000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -12728,7 +12873,7 @@
             "high": ""
           },
           "playlistPosition": 33,
-          "viewCount": 640000,
+          "viewCount": 641000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -12889,7 +13034,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 71,
+          "playlistPosition": 72,
           "viewCount": 2400000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -12949,7 +13094,7 @@
             "high": ""
           },
           "playlistPosition": 139,
-          "viewCount": 6800000,
+          "viewCount": 6900000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -13106,7 +13251,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 72,
+          "playlistPosition": 73,
           "viewCount": 3300000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -13166,7 +13311,7 @@
             "high": ""
           },
           "playlistPosition": 42,
-          "viewCount": 714000,
+          "viewCount": 715000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -13325,7 +13470,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 73,
+          "playlistPosition": 74,
           "viewCount": 875000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -13542,7 +13687,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 74,
+          "playlistPosition": 75,
           "viewCount": 1700000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -13687,7 +13832,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 75,
+          "playlistPosition": 76,
           "viewCount": 4500000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -13906,7 +14051,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 76,
+          "playlistPosition": 77,
           "viewCount": 2500000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -14123,7 +14268,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 77,
+          "playlistPosition": 78,
           "viewCount": 10000000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -14342,7 +14487,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 78,
+          "playlistPosition": 79,
           "viewCount": 2600000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -14497,7 +14642,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 79,
+          "playlistPosition": 80,
           "viewCount": 2200000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -14644,7 +14789,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 80,
+          "playlistPosition": 81,
           "viewCount": 3500000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -14861,7 +15006,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 81,
+          "playlistPosition": 82,
           "viewCount": 2300000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -15006,7 +15151,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 82,
+          "playlistPosition": 83,
           "viewCount": 1400000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -15223,7 +15368,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 83,
+          "playlistPosition": 84,
           "viewCount": 20000000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -15446,7 +15591,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 84,
+          "playlistPosition": 85,
           "viewCount": 515000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -15663,7 +15808,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 85,
+          "playlistPosition": 86,
           "viewCount": 2700000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -15807,7 +15952,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 86,
+          "playlistPosition": 87,
           "viewCount": 4100000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -15954,7 +16099,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 87,
+          "playlistPosition": 88,
           "viewCount": 11000000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -16175,7 +16320,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 88,
+          "playlistPosition": 89,
           "viewCount": 2900000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -16234,7 +16379,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 171,
+          "playlistPosition": 172,
           "viewCount": 527000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -16293,7 +16438,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 278,
+          "playlistPosition": 279,
           "viewCount": 13000000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -16437,7 +16582,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 89,
+          "playlistPosition": 90,
           "viewCount": 1300000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -16496,7 +16641,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 90,
+          "playlistPosition": 91,
           "viewCount": 6400000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -16651,7 +16796,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 91,
+          "playlistPosition": 92,
           "viewCount": 2800000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -16802,7 +16947,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 92,
+          "playlistPosition": 93,
           "viewCount": 385000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -16861,7 +17006,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 93,
+          "playlistPosition": 94,
           "viewCount": 4100000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -17012,7 +17157,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 94,
+          "playlistPosition": 95,
           "viewCount": 616000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -17071,7 +17216,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 95,
+          "playlistPosition": 96,
           "viewCount": 3300000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -17222,7 +17367,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 96,
+          "playlistPosition": 97,
           "viewCount": 601000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -17281,7 +17426,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 97,
+          "playlistPosition": 98,
           "viewCount": 5400000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -17436,7 +17581,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 98,
+          "playlistPosition": 99,
           "viewCount": 3600000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -17661,7 +17806,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 99,
+          "playlistPosition": 100,
           "viewCount": 724000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -17720,7 +17865,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 100,
+          "playlistPosition": 101,
           "viewCount": 6800000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -17871,7 +18016,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 101,
+          "playlistPosition": 102,
           "viewCount": 1100000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -17930,7 +18075,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 102,
+          "playlistPosition": 103,
           "viewCount": 13000000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -18075,7 +18220,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 103,
+          "playlistPosition": 104,
           "viewCount": 4100000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -18292,7 +18437,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 104,
+          "playlistPosition": 105,
           "viewCount": 3100000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -18351,7 +18496,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 107,
+          "playlistPosition": 108,
           "viewCount": 1200000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -18574,7 +18719,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 105,
+          "playlistPosition": 106,
           "viewCount": 6000000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -18793,7 +18938,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 106,
+          "playlistPosition": 107,
           "viewCount": 4400000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -18938,7 +19083,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 108,
+          "playlistPosition": 109,
           "viewCount": 1400000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -19085,7 +19230,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 109,
+          "playlistPosition": 110,
           "viewCount": 9100000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -19145,7 +19290,7 @@
             "high": ""
           },
           "playlistPosition": 29,
-          "viewCount": 627000,
+          "viewCount": 629000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -19302,7 +19447,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 110,
+          "playlistPosition": 111,
           "viewCount": 9100000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -19519,7 +19664,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 111,
+          "playlistPosition": 112,
           "viewCount": 1100000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -19668,7 +19813,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 112,
+          "playlistPosition": 113,
           "viewCount": 2200000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -19887,7 +20032,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 113,
+          "playlistPosition": 114,
           "viewCount": 1400000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -20106,7 +20251,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 114,
+          "playlistPosition": 115,
           "viewCount": 4200000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -20323,7 +20468,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 115,
+          "playlistPosition": 116,
           "viewCount": 20000000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -20470,7 +20615,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 116,
+          "playlistPosition": 117,
           "viewCount": 1600000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -20697,7 +20842,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 117,
+          "playlistPosition": 118,
           "viewCount": 5900000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -20916,7 +21061,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 118,
+          "playlistPosition": 119,
           "viewCount": 1700000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -21135,7 +21280,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 119,
+          "playlistPosition": 120,
           "viewCount": 2400000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -21359,7 +21504,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 121,
+          "playlistPosition": 122,
           "viewCount": 1100000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -21506,7 +21651,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 122,
+          "playlistPosition": 123,
           "viewCount": 2900000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -21655,7 +21800,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 123,
+          "playlistPosition": 124,
           "viewCount": 8400000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -21874,7 +22019,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 124,
+          "playlistPosition": 125,
           "viewCount": 7200000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -22097,7 +22242,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 125,
+          "playlistPosition": 126,
           "viewCount": 288000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -22156,7 +22301,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 263,
+          "playlistPosition": 264,
           "viewCount": 1600000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -22303,7 +22448,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 126,
+          "playlistPosition": 127,
           "viewCount": 5500000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -22524,7 +22669,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 127,
+          "playlistPosition": 128,
           "viewCount": 12000000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -22743,7 +22888,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 128,
+          "playlistPosition": 129,
           "viewCount": 7300000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -22888,7 +23033,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 129,
+          "playlistPosition": 130,
           "viewCount": 2400000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -23035,7 +23180,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 130,
+          "playlistPosition": 131,
           "viewCount": 5200000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -23256,7 +23401,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 131,
+          "playlistPosition": 132,
           "viewCount": 4400000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -23316,7 +23461,7 @@
             "high": ""
           },
           "playlistPosition": 62,
-          "viewCount": 971000,
+          "viewCount": 972000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -23475,7 +23620,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 132,
+          "playlistPosition": 133,
           "viewCount": 1100000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -23626,7 +23771,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 133,
+          "playlistPosition": 134,
           "viewCount": 386000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -23771,7 +23916,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 134,
+          "playlistPosition": 135,
           "viewCount": 5900000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -23998,7 +24143,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 135,
+          "playlistPosition": 136,
           "viewCount": 11000000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -24143,7 +24288,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 136,
+          "playlistPosition": 137,
           "viewCount": 15000000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -24290,8 +24435,8 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 137,
-          "viewCount": 2800000,
+          "playlistPosition": 138,
+          "viewCount": 2900000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -24507,7 +24652,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 138,
+          "playlistPosition": 139,
           "viewCount": 7500000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -24726,8 +24871,8 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 139,
-          "viewCount": 1500000,
+          "playlistPosition": 140,
+          "viewCount": 1600000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -24873,7 +25018,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 140,
+          "playlistPosition": 141,
           "viewCount": 3400000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -25092,7 +25237,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 141,
+          "playlistPosition": 142,
           "viewCount": 4600000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -25241,7 +25386,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 142,
+          "playlistPosition": 143,
           "viewCount": 5600000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -25458,7 +25603,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 143,
+          "playlistPosition": 144,
           "viewCount": 1100000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -25675,7 +25820,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 144,
+          "playlistPosition": 145,
           "viewCount": 3500000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -25894,8 +26039,8 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 145,
-          "viewCount": 4300000,
+          "playlistPosition": 146,
+          "viewCount": 4400000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -25954,7 +26099,7 @@
             "high": ""
           },
           "playlistPosition": 85,
-          "viewCount": 556000,
+          "viewCount": 557000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -26111,7 +26256,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 146,
+          "playlistPosition": 147,
           "viewCount": 2500000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -26256,7 +26401,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 147,
+          "playlistPosition": 148,
           "viewCount": 3100000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -26473,7 +26618,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 148,
+          "playlistPosition": 149,
           "viewCount": 11000000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -26622,8 +26767,8 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 149,
-          "viewCount": 9600000,
+          "playlistPosition": 150,
+          "viewCount": 9700000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -26839,7 +26984,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 150,
+          "playlistPosition": 151,
           "viewCount": 1900000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -26986,7 +27131,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 151,
+          "playlistPosition": 152,
           "viewCount": 3400000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -27141,7 +27286,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 152,
+          "playlistPosition": 153,
           "viewCount": 7500000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -27370,7 +27515,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 153,
+          "playlistPosition": 154,
           "viewCount": 961000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -27521,7 +27666,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 154,
+          "playlistPosition": 155,
           "viewCount": 503000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -27668,7 +27813,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 155,
+          "playlistPosition": 156,
           "viewCount": 1800000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -27817,7 +27962,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 156,
+          "playlistPosition": 157,
           "viewCount": 11000000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -28040,7 +28185,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 157,
+          "playlistPosition": 158,
           "viewCount": 4300000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -28259,7 +28404,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 158,
+          "playlistPosition": 159,
           "viewCount": 10000000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -28406,7 +28551,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 159,
+          "playlistPosition": 160,
           "viewCount": 2300000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -28551,7 +28696,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 160,
+          "playlistPosition": 161,
           "viewCount": 7500000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -28698,7 +28843,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 161,
+          "playlistPosition": 162,
           "viewCount": 5000000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -28758,7 +28903,7 @@
             "high": ""
           },
           "playlistPosition": 93,
-          "viewCount": 688000,
+          "viewCount": 689000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -28921,7 +29066,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 162,
+          "playlistPosition": 163,
           "viewCount": 1100000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -29140,7 +29285,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 163,
+          "playlistPosition": 164,
           "viewCount": 1600000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -29285,7 +29430,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 164,
+          "playlistPosition": 165,
           "viewCount": 9900000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -29504,7 +29649,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 165,
+          "playlistPosition": 166,
           "viewCount": 4500000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -29651,7 +29796,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 166,
+          "playlistPosition": 167,
           "viewCount": 1000000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -29876,7 +30021,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 167,
+          "playlistPosition": 168,
           "viewCount": 17000000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -30094,7 +30239,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 168,
+          "playlistPosition": 169,
           "viewCount": 3400000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -30238,7 +30383,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 169,
+          "playlistPosition": 170,
           "viewCount": 4300000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -30385,7 +30530,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 170,
+          "playlistPosition": 171,
           "viewCount": 4100000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -30532,7 +30677,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 172,
+          "playlistPosition": 173,
           "viewCount": 3300000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -30677,7 +30822,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 173,
+          "playlistPosition": 174,
           "viewCount": 5300000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -30824,7 +30969,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 174,
+          "playlistPosition": 175,
           "viewCount": 1300000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -30971,7 +31116,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 175,
+          "playlistPosition": 176,
           "viewCount": 1300000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -31187,7 +31332,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 176,
+          "playlistPosition": 177,
           "viewCount": 5900000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -31334,7 +31479,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 177,
+          "playlistPosition": 178,
           "viewCount": 2900000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -31481,7 +31626,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 178,
+          "playlistPosition": 179,
           "viewCount": 894000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -31628,7 +31773,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 179,
+          "playlistPosition": 180,
           "viewCount": 3100000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -31847,7 +31992,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 180,
+          "playlistPosition": 181,
           "viewCount": 4000000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -31992,7 +32137,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 181,
+          "playlistPosition": 182,
           "viewCount": 3400000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -32211,7 +32356,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 182,
+          "playlistPosition": 183,
           "viewCount": 11000000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -32358,7 +32503,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 183,
+          "playlistPosition": 184,
           "viewCount": 3500000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -32505,7 +32650,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 184,
+          "playlistPosition": 185,
           "viewCount": 1600000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -32658,7 +32803,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 185,
+          "playlistPosition": 186,
           "viewCount": 676000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -32717,7 +32862,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 273,
+          "playlistPosition": 274,
           "viewCount": 3700000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -32862,7 +33007,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 186,
+          "playlistPosition": 187,
           "viewCount": 18000000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -33081,7 +33226,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 187,
+          "playlistPosition": 188,
           "viewCount": 1400000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -33300,7 +33445,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 188,
+          "playlistPosition": 189,
           "viewCount": 4000000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -33442,7 +33587,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 189,
+          "playlistPosition": 190,
           "viewCount": 6500000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -33659,7 +33804,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 190,
+          "playlistPosition": 191,
           "viewCount": 13000000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -33890,7 +34035,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 191,
+          "playlistPosition": 192,
           "viewCount": 12000000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -34109,7 +34254,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 192,
+          "playlistPosition": 193,
           "viewCount": 7900000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -34264,7 +34409,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 193,
+          "playlistPosition": 194,
           "viewCount": 607000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -34323,7 +34468,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 267,
+          "playlistPosition": 268,
           "viewCount": 3000000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -34470,7 +34615,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 194,
+          "playlistPosition": 195,
           "viewCount": 5800000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -34688,7 +34833,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 195,
+          "playlistPosition": 196,
           "viewCount": 4800000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -34835,7 +34980,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 196,
+          "playlistPosition": 197,
           "viewCount": 3100000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -34992,7 +35137,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 197,
+          "playlistPosition": 198,
           "viewCount": 1100000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -35213,7 +35358,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 198,
+          "playlistPosition": 199,
           "viewCount": 10000000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -35360,7 +35505,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 199,
+          "playlistPosition": 200,
           "viewCount": 8500000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -35507,7 +35652,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 200,
+          "playlistPosition": 201,
           "viewCount": 2500000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -35728,7 +35873,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 201,
+          "playlistPosition": 202,
           "viewCount": 3900000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -35875,7 +36020,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 202,
+          "playlistPosition": 203,
           "viewCount": 16000000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -36096,7 +36241,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 203,
+          "playlistPosition": 204,
           "viewCount": 2800000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -36247,7 +36392,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 205,
+          "playlistPosition": 206,
           "viewCount": 2700000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -36306,7 +36451,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 219,
+          "playlistPosition": 220,
           "viewCount": 956000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -36457,7 +36602,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 206,
+          "playlistPosition": 207,
           "viewCount": 5600000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -36606,7 +36751,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 207,
+          "playlistPosition": 208,
           "viewCount": 13000000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -36827,7 +36972,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 208,
+          "playlistPosition": 209,
           "viewCount": 7400000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -37042,7 +37187,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 209,
+          "playlistPosition": 210,
           "viewCount": 10000000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -37265,7 +37410,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 210,
+          "playlistPosition": 211,
           "viewCount": 9500000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -37488,7 +37633,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 211,
+          "playlistPosition": 212,
           "viewCount": 5800000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -37715,7 +37860,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 212,
+          "playlistPosition": 213,
           "viewCount": 15000000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -37939,7 +38084,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 213,
+          "playlistPosition": 214,
           "viewCount": 11000000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -38156,7 +38301,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 214,
+          "playlistPosition": 215,
           "viewCount": 9800000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -38375,7 +38520,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 215,
+          "playlistPosition": 216,
           "viewCount": 3900000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -38522,7 +38667,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 216,
+          "playlistPosition": 217,
           "viewCount": 1200000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -38669,7 +38814,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 217,
+          "playlistPosition": 218,
           "viewCount": 5100000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -38818,7 +38963,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 218,
+          "playlistPosition": 219,
           "viewCount": 6100000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -39037,7 +39182,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 220,
+          "playlistPosition": 221,
           "viewCount": 14000000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -39256,7 +39401,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 221,
+          "playlistPosition": 222,
           "viewCount": 10000000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -39403,7 +39548,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 222,
+          "playlistPosition": 223,
           "viewCount": 5400000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -39552,7 +39697,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 223,
+          "playlistPosition": 224,
           "viewCount": 2400000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -39701,7 +39846,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 224,
+          "playlistPosition": 225,
           "viewCount": 57000000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -39920,7 +40065,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 225,
+          "playlistPosition": 226,
           "viewCount": 3300000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -40065,7 +40210,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 226,
+          "playlistPosition": 227,
           "viewCount": 7900000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -40282,7 +40427,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 227,
+          "playlistPosition": 228,
           "viewCount": 12000000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -40429,7 +40574,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 228,
+          "playlistPosition": 229,
           "viewCount": 4500000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -40576,7 +40721,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 229,
+          "playlistPosition": 230,
           "viewCount": 4800000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -40725,7 +40870,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 230,
+          "playlistPosition": 231,
           "viewCount": 12000000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -40946,7 +41091,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 231,
+          "playlistPosition": 232,
           "viewCount": 4300000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -41093,7 +41238,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 232,
+          "playlistPosition": 233,
           "viewCount": 3400000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -41153,7 +41298,7 @@
             "high": ""
           },
           "playlistPosition": 140,
-          "viewCount": 915000,
+          "viewCount": 916000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -41314,7 +41459,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 233,
+          "playlistPosition": 234,
           "viewCount": 1300000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -41373,7 +41518,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 277,
+          "playlistPosition": 278,
           "viewCount": 1500000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -41586,7 +41731,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 234,
+          "playlistPosition": 235,
           "viewCount": 11000000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -41733,7 +41878,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 235,
+          "playlistPosition": 236,
           "viewCount": 3900000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -41884,7 +42029,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 236,
+          "playlistPosition": 237,
           "viewCount": 4900000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -42105,7 +42250,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 237,
+          "playlistPosition": 238,
           "viewCount": 3900000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -42249,7 +42394,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 238,
+          "playlistPosition": 239,
           "viewCount": 14000000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -42396,7 +42541,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 239,
+          "playlistPosition": 240,
           "viewCount": 2200000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -42541,7 +42686,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 240,
+          "playlistPosition": 241,
           "viewCount": 5200000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -42688,7 +42833,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 241,
+          "playlistPosition": 242,
           "viewCount": 14000000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -42830,7 +42975,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 242,
+          "playlistPosition": 243,
           "viewCount": 7900000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -42975,7 +43120,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 243,
+          "playlistPosition": 244,
           "viewCount": 2900000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -43122,7 +43267,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 244,
+          "playlistPosition": 245,
           "viewCount": 4100000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -43267,7 +43412,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 245,
+          "playlistPosition": 246,
           "viewCount": 25000000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -43416,7 +43561,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 246,
+          "playlistPosition": 247,
           "viewCount": 4700000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -43476,7 +43621,7 @@
             "high": ""
           },
           "playlistPosition": 145,
-          "viewCount": 729000,
+          "viewCount": 730000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -43634,7 +43779,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 247,
+          "playlistPosition": 248,
           "viewCount": 8400000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -43783,7 +43928,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 248,
+          "playlistPosition": 249,
           "viewCount": 6100000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -44004,7 +44149,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 249,
+          "playlistPosition": 250,
           "viewCount": 5200000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -44151,7 +44296,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 250,
+          "playlistPosition": 251,
           "viewCount": 32000000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -44370,7 +44515,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 251,
+          "playlistPosition": 252,
           "viewCount": 2800000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -44517,7 +44662,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 252,
+          "playlistPosition": 253,
           "viewCount": 6200000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -44666,7 +44811,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 253,
+          "playlistPosition": 254,
           "viewCount": 4100000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -44883,7 +45028,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 254,
+          "playlistPosition": 255,
           "viewCount": 1900000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -45032,7 +45177,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 255,
+          "playlistPosition": 256,
           "viewCount": 16000000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -45251,7 +45396,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 256,
+          "playlistPosition": 257,
           "viewCount": 2100000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -45400,7 +45545,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 257,
+          "playlistPosition": 258,
           "viewCount": 26000000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -45623,7 +45768,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 258,
+          "playlistPosition": 259,
           "viewCount": 17000000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -45770,7 +45915,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 259,
+          "playlistPosition": 260,
           "viewCount": 3500000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -45917,7 +46062,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 260,
+          "playlistPosition": 261,
           "viewCount": 8500000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -46066,7 +46211,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 261,
+          "playlistPosition": 262,
           "viewCount": 17000000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -46287,7 +46432,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 262,
+          "playlistPosition": 263,
           "viewCount": 4800000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -46434,7 +46579,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 264,
+          "playlistPosition": 265,
           "viewCount": 10000000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -46579,7 +46724,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 265,
+          "playlistPosition": 266,
           "viewCount": 11000000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -46638,7 +46783,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 279,
+          "playlistPosition": 280,
           "viewCount": 3900000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -46857,7 +47002,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 266,
+          "playlistPosition": 267,
           "viewCount": 6300000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -47008,7 +47153,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 268,
+          "playlistPosition": 269,
           "viewCount": 2100000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -47226,7 +47371,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 269,
+          "playlistPosition": 270,
           "viewCount": 4800000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -47373,7 +47518,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 270,
+          "playlistPosition": 271,
           "viewCount": 9100000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -47520,7 +47665,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 271,
+          "playlistPosition": 272,
           "viewCount": 4000000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -47741,7 +47886,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 272,
+          "playlistPosition": 273,
           "viewCount": 5600000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -47960,7 +48105,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 274,
+          "playlistPosition": 275,
           "viewCount": 5600000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -48111,7 +48256,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 275,
+          "playlistPosition": 276,
           "viewCount": 15000000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -48334,7 +48479,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 276,
+          "playlistPosition": 277,
           "viewCount": 5700000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -48551,7 +48696,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 280,
+          "playlistPosition": 281,
           "viewCount": 9400000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -48698,7 +48843,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 281,
+          "playlistPosition": 282,
           "viewCount": 5600000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -48843,7 +48988,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 282,
+          "playlistPosition": 283,
           "viewCount": 6700000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -49062,7 +49207,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 283,
+          "playlistPosition": 284,
           "viewCount": 2600000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -49209,7 +49354,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 284,
+          "playlistPosition": 285,
           "viewCount": 1500000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -49360,7 +49505,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 285,
+          "playlistPosition": 286,
           "viewCount": 8200000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -49419,7 +49564,7 @@
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 286,
+          "playlistPosition": 287,
           "viewCount": 5800000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
@@ -49501,151 +49646,6 @@
       }
     },
     {
-      "id": "song_シャンティ",
-      "sekaiMusicId": 276,
-      "title": "シャンティ",
-      "titleJp": "シャンティ",
-      "titleRomaji": null,
-      "titleEn": null,
-      "aliases": [],
-      "creators": {},
-      "classification": {
-        "units": [
-          "Vivid BAD SQUAD"
-        ],
-        "virtualSingers": [
-          "KAITO"
-        ],
-        "category": "cover",
-        "mvType": "mv",
-        "tags": [
-          "游戏3D MV",
-          "官方MV",
-          "Vivid BAD SQUAD",
-          "KAITO"
-        ]
-      },
-      "dates": {
-        "sekaiReleaseDate": null,
-        "youtubeUploadDate": null,
-        "originalReleaseDate": null
-      },
-      "gameData": {
-        "difficulty": {
-          "easy": null,
-          "normal": null,
-          "hard": null,
-          "expert": null,
-          "master": null
-        },
-        "duration": null,
-        "bpm": null,
-        "publishedAt": "2023-05-19 15:00:00"
-      },
-      "videos": [
-        {
-          "type": "official_2dmv",
-          "variant": "unit_version",
-          "version": {
-            "base": "sekai",
-            "special": [],
-            "label": "Vivid BAD SQUAD",
-            "source": "manual_override"
-          },
-          "videoId": "V1ayatLU4zQ",
-          "url": "https://www.youtube.com/watch?v=V1ayatLU4zQ",
-          "title": "シャンティ / Vivid BAD SQUAD × KAITO",
-          "description": "",
-          "channelTitle": "プロジェクトセカイ カラフルステージ! feat. 初音ミク",
-          "channelId": "UCdMGYXL38w6htx6Yf9YJa-w",
-          "uploadDate": "",
-          "thumbnails": {
-            "default": "",
-            "medium": "",
-            "high": ""
-          },
-          "playlistPosition": 287,
-          "viewCount": 0,
-          "likeCount": 0,
-          "sourceKey": "official_2dmv",
-          "sourceName": "官方 2DMV Playlist",
-          "sourceKind": "playlist",
-          "sourceUrl": "https://www.youtube.com/playlist?list=PLiFNg5fXiX32G3fNBC7U02t19zVkHAmdD",
-          "staff": {
-            "illustrators": [],
-            "pvCreators": [],
-            "otherRoles": {
-              "illustrationAnimation": [],
-              "lyricDesign": [],
-              "animation": [],
-              "design": [],
-              "cg3d": [],
-              "direction": [],
-              "storyboard": [],
-              "compositing": [],
-              "editing": [],
-              "production": [],
-              "productionSupport": [],
-              "lyricist": [],
-              "composer": [],
-              "arranger": [],
-              "vocalist": [],
-              "musician": [],
-              "mixing": [],
-              "mastering": [],
-              "vocalEdit": [],
-              "musicProduction": [],
-              "unknown": []
-            },
-            "contributors": [],
-            "unparsedLines": [],
-            "unknownRoleLines": []
-          }
-        }
-      ],
-      "staffSummary": {
-        "illustrators": [],
-        "pvCreators": [],
-        "otherRoles": {
-          "illustrationAnimation": [],
-          "lyricDesign": [],
-          "animation": [],
-          "design": [],
-          "cg3d": [],
-          "direction": [],
-          "storyboard": [],
-          "compositing": [],
-          "editing": [],
-          "production": [],
-          "productionSupport": [],
-          "lyricist": [],
-          "composer": [],
-          "arranger": [],
-          "vocalist": [],
-          "musician": [],
-          "mixing": [],
-          "mastering": [],
-          "vocalEdit": [],
-          "musicProduction": [],
-          "unknown": []
-        },
-        "allContributors": []
-      },
-      "performerSummary": {
-        "performers": []
-      },
-      "videoVersionSummary": {
-        "bases": [
-          "sekai"
-        ],
-        "special": [],
-        "labels": [
-          "Vivid BAD SQUAD",
-          "游戏3D MV"
-        ]
-      }
-    },
-    {
       "id": "song_Dancer in the Bunny feat. Hatsune Miku",
       "sekaiMusicId": null,
       "title": "Dancer in the Bunny feat. Hatsune Miku",
@@ -49695,7 +49695,7 @@
             "high": ""
           },
           "playlistPosition": 0,
-          "viewCount": 115000,
+          "viewCount": 135000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -49835,7 +49835,7 @@
             "high": ""
           },
           "playlistPosition": 2,
-          "viewCount": 263000,
+          "viewCount": 265000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -49977,7 +49977,7 @@
             "high": ""
           },
           "playlistPosition": 3,
-          "viewCount": 364000,
+          "viewCount": 365000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -50117,7 +50117,7 @@
             "high": ""
           },
           "playlistPosition": 5,
-          "viewCount": 817000,
+          "viewCount": 819000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -50272,7 +50272,7 @@
             "high": ""
           },
           "playlistPosition": 6,
-          "viewCount": 800000,
+          "viewCount": 804000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -50413,7 +50413,7 @@
             "high": ""
           },
           "playlistPosition": 7,
-          "viewCount": 486000,
+          "viewCount": 487000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -51604,7 +51604,7 @@
             "high": ""
           },
           "playlistPosition": 58,
-          "viewCount": 340000,
+          "viewCount": 341000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -52179,7 +52179,7 @@
             "high": ""
           },
           "playlistPosition": 70,
-          "viewCount": 820000,
+          "viewCount": 821000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -52334,7 +52334,7 @@
             "high": ""
           },
           "playlistPosition": 71,
-          "viewCount": 613000,
+          "viewCount": 614000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
