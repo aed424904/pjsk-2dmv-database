@@ -47839,6 +47839,40 @@
     ]
   },
   {
+    "id": 827,
+    "title": "まるで二重振り子のセカイ！",
+    "creators": {
+      "creatorArtistId": 355,
+      "creatorArtistName": "霧四面体",
+      "lyricist": "霧四面体",
+      "composer": "霧四面体",
+      "arranger": "霧四面体"
+    },
+    "tags": [
+      "all",
+      "vocaloid"
+    ],
+    "categories": [],
+    "songType": "cover",
+    "publishedAt": 1798264800000,
+    "releasedAt": 1771632000000,
+    "originalVideoLink": "https://youtu.be/cgtz26WQaoY?si=mA7O88eNAKFR1L4v",
+    "vocals": [
+      {
+        "id": 1871,
+        "musicVocalType": "original_song",
+        "caption": "バーチャル・シンガーver.",
+        "characters": [
+          {
+            "characterType": "game_character",
+            "characterId": 21
+          }
+        ],
+        "assetbundleName": "vs_0827_01"
+      }
+    ]
+  },
+  {
     "id": 828,
     "title": "プレデター",
     "creators": {
@@ -48047,6 +48081,40 @@
           }
         ],
         "assetbundleName": "se_0841_01"
+      }
+    ]
+  },
+  {
+    "id": 856,
+    "title": "BOSS",
+    "creators": {
+      "creatorArtistId": 356,
+      "creatorArtistName": "NIL",
+      "lyricist": "NIL",
+      "composer": "NIL",
+      "arranger": "NIL"
+    },
+    "tags": [
+      "all",
+      "vocaloid"
+    ],
+    "categories": [],
+    "songType": "cover",
+    "publishedAt": 1798524000000,
+    "releasedAt": 1740096000000,
+    "originalVideoLink": "https://www.youtube.com/watch?v=IQsWxIdNGRI",
+    "vocals": [
+      {
+        "id": 1900,
+        "musicVocalType": "original_song",
+        "caption": "バーチャル・シンガーver.",
+        "characters": [
+          {
+            "characterType": "game_character",
+            "characterId": 26
+          }
+        ],
+        "assetbundleName": "vs_0856_01"
       }
     ]
   }
