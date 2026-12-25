@@ -1,22 +1,22 @@
 {
   "metadata": {
     "version": "1.0.0",
-    "generatedAt": "2026-12-24T04:51:03.776233",
+    "generatedAt": "2026-12-25T04:36:31.533718",
     "sources": [
       "sekai-master-db-diff-main/musics.json",
       "sekai-master-db-diff-main/musicTags.json",
       "sekai-master-db-diff-main/musicOriginals.json"
     ],
     "stats": {
-      "totalSongs": 751,
-      "songsWithOriginalVideoLink": 522,
+      "totalSongs": 753,
+      "songsWithOriginalVideoLink": 524,
       "unitBreakdown": {
         "Leo/need": 94,
         "MORE MORE JUMP!": 94,
         "Vivid BAD SQUAD": 94,
         "Wonderlands x Showtime": 94,
         "25-ji, Nightcord de.": 92,
-        "Virtual Singer": 484
+        "Virtual Singer": 486
       }
     }
   },
@@ -19314,6 +19314,31 @@
       "originalVideoLink": "https://youtu.be/S2U_yNp8udk?si=_OyM7v6eH1DgAlh7"
     },
     {
+      "id": 827,
+      "seq": 1172201,
+      "title": "まるで二重振り子のセカイ！",
+      "pronunciation": "まるでにじゅうふりこのせかい",
+      "lyricist": "霧四面体",
+      "composer": "霧四面体",
+      "arranger": "霧四面体",
+      "categories": [],
+      "publishedAt": "2026-12-26 15:00:00",
+      "releasedAt": "2026-02-21 00:00:00",
+      "isNewlyWrittenMusic": false,
+      "isFullLength": false,
+      "tags": [
+        "all",
+        "vocaloid"
+      ],
+      "unitTags": [
+        "vocaloid"
+      ],
+      "units": [
+        "Virtual Singer"
+      ],
+      "originalVideoLink": "https://youtu.be/cgtz26WQaoY?si=mA7O88eNAKFR1L4v"
+    },
+    {
       "id": 828,
       "seq": 1470901,
       "title": "プレデター",
@@ -19412,6 +19437,31 @@
         "Wonderlands x Showtime"
       ],
       "originalVideoLink": null
+    },
+    {
+      "id": 856,
+      "seq": 1172301,
+      "title": "BOSS",
+      "pronunciation": "ぼす",
+      "lyricist": "NIL",
+      "composer": "NIL",
+      "arranger": "NIL",
+      "categories": [],
+      "publishedAt": "2026-12-29 15:00:00",
+      "releasedAt": "2025-02-21 00:00:00",
+      "isNewlyWrittenMusic": false,
+      "isFullLength": false,
+      "tags": [
+        "all",
+        "vocaloid"
+      ],
+      "unitTags": [
+        "vocaloid"
+      ],
+      "units": [
+        "Virtual Singer"
+      ],
+      "originalVideoLink": "https://www.youtube.com/watch?v=IQsWxIdNGRI"
     }
   ]
 }
