@@ -1,10 +1,10 @@
 {
   "metadata": {
     "version": "2.2.0",
-    "generatedAt": "2026-12-29T05:53:17.423419",
+    "generatedAt": "2026-12-30T04:53:49.735230",
     "sources": [
-      "YouTube Snapshot (官方 2DMV Playlist (playlist_official_2dmv_20261229_055314.json))",
-      "YouTube Snapshot (书下曲本家 MV Playlist (playlist_commissioned_original_mv_20261229_055315.json))",
+      "YouTube Snapshot (官方 2DMV Playlist (playlist_official_2dmv_20261230_045343.json))",
+      "YouTube Snapshot (书下曲本家 MV Playlist (playlist_commissioned_original_mv_20261230_045344.json))",
       "Sekai Viewer musics.json",
       "Sekai Viewer musicTag.json",
       "output/musics_base.json",
@@ -13,9 +13,9 @@
       "Manual original_video_overrides.json (36 videos)"
     ],
     "stats": {
-      "totalSongs": 321,
+      "totalSongs": 325,
       "totalVideos": 467,
-      "matchedSekai": 295,
+      "matchedSekai": 296,
       "videoTypeBreakdown": {
         "official_2dmv": 288,
         "original_mv": 179
@@ -26,7 +26,7 @@
         "25時、ナイトコードで。": 63,
         "MORE MORE JUMP!": 60,
         "Leo/need": 59,
-        "Virtual Singer": 154
+        "Virtual Singer": 155
       }
     }
   },
@@ -96,7 +96,7 @@
             "high": ""
           },
           "playlistPosition": 0,
-          "viewCount": 297000,
+          "viewCount": 305000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -241,7 +241,7 @@
             "high": ""
           },
           "playlistPosition": 1,
-          "viewCount": 626000,
+          "viewCount": 648000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -386,7 +386,7 @@
             "high": ""
           },
           "playlistPosition": 2,
-          "viewCount": 740000,
+          "viewCount": 752000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -531,7 +531,7 @@
             "high": ""
           },
           "playlistPosition": 3,
-          "viewCount": 801000,
+          "viewCount": 815000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -590,7 +590,7 @@
             "high": ""
           },
           "playlistPosition": 1,
-          "viewCount": 78000,
+          "viewCount": 80000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -748,7 +748,7 @@
             "high": ""
           },
           "playlistPosition": 4,
-          "viewCount": 530000,
+          "viewCount": 534000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -1223,7 +1223,7 @@
             "high": ""
           },
           "playlistPosition": 4,
-          "viewCount": 480000,
+          "viewCount": 482000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -1526,7 +1526,7 @@
             "high": ""
           },
           "playlistPosition": 9,
-          "viewCount": 661000,
+          "viewCount": 665000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -1730,7 +1730,7 @@
             "high": ""
           },
           "playlistPosition": 8,
-          "viewCount": 595000,
+          "viewCount": 596000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -1894,7 +1894,7 @@
             "high": ""
           },
           "playlistPosition": 11,
-          "viewCount": 917000,
+          "viewCount": 920000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -2098,7 +2098,7 @@
             "high": ""
           },
           "playlistPosition": 12,
-          "viewCount": 639000,
+          "viewCount": 642000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -2157,7 +2157,7 @@
             "high": ""
           },
           "playlistPosition": 50,
-          "viewCount": 930000,
+          "viewCount": 931000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -2508,66 +2508,7 @@
             "high": ""
           },
           "playlistPosition": 14,
-          "viewCount": 889000,
-          "likeCount": 0,
-          "sourceKey": "official_2dmv",
-          "sourceName": "官方 2DMV Playlist",
-          "sourceKind": "playlist",
-          "sourceUrl": "https://www.youtube.com/playlist?list=PLiFNg5fXiX32G3fNBC7U02t19zVkHAmdD",
-          "staff": {
-            "illustrators": [],
-            "pvCreators": [],
-            "otherRoles": {
-              "illustrationAnimation": [],
-              "lyricDesign": [],
-              "animation": [],
-              "design": [],
-              "cg3d": [],
-              "direction": [],
-              "storyboard": [],
-              "compositing": [],
-              "editing": [],
-              "production": [],
-              "productionSupport": [],
-              "lyricist": [],
-              "composer": [],
-              "arranger": [],
-              "vocalist": [],
-              "musician": [],
-              "mixing": [],
-              "mastering": [],
-              "vocalEdit": [],
-              "musicProduction": [],
-              "unknown": []
-            },
-            "contributors": [],
-            "unparsedLines": [],
-            "unknownRoleLines": []
-          }
-        },
-        {
-          "type": "official_2dmv",
-          "variant": "unit_version",
-          "version": {
-            "base": "sekai",
-            "special": [],
-            "label": "Vivid BAD SQUAD",
-            "source": "manual_override"
-          },
-          "videoId": "TExe8q822cs",
-          "url": "https://www.youtube.com/watch?v=TExe8q822cs",
-          "title": "酔いどれ知らず / Vivid BAD SQUAD × MEIKO",
-          "description": "",
-          "channelTitle": "プロジェクトセカイ カラフルステージ! feat. 初音ミク",
-          "channelId": "UCdMGYXL38w6htx6Yf9YJa-w",
-          "uploadDate": "",
-          "thumbnails": {
-            "default": "",
-            "medium": "",
-            "high": ""
-          },
-          "playlistPosition": 65,
-          "viewCount": 1100000,
+          "viewCount": 890000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -2711,7 +2652,7 @@
             "high": ""
           },
           "playlistPosition": 15,
-          "viewCount": 3000000,
+          "viewCount": 3100000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -3673,7 +3614,7 @@
             "high": ""
           },
           "playlistPosition": 20,
-          "viewCount": 288000,
+          "viewCount": 289000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -3818,7 +3759,7 @@
             "high": ""
           },
           "playlistPosition": 21,
-          "viewCount": 402000,
+          "viewCount": 403000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -4037,7 +3978,7 @@
             "high": ""
           },
           "playlistPosition": 22,
-          "viewCount": 675000,
+          "viewCount": 677000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -4466,7 +4407,7 @@
             "high": ""
           },
           "playlistPosition": 12,
-          "viewCount": 700000,
+          "viewCount": 702000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -4773,7 +4714,7 @@
             "high": ""
           },
           "playlistPosition": 26,
-          "viewCount": 774000,
+          "viewCount": 777000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -4832,7 +4773,7 @@
             "high": ""
           },
           "playlistPosition": 14,
-          "viewCount": 89000,
+          "viewCount": 90000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -4990,7 +4931,7 @@
             "high": ""
           },
           "playlistPosition": 27,
-          "viewCount": 964000,
+          "viewCount": 967000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -5141,7 +5082,7 @@
             "high": ""
           },
           "playlistPosition": 28,
-          "viewCount": 902000,
+          "viewCount": 905000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -5881,7 +5822,7 @@
             "high": ""
           },
           "playlistPosition": 20,
-          "viewCount": 268000,
+          "viewCount": 269000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -6186,7 +6127,7 @@
             "high": ""
           },
           "playlistPosition": 33,
-          "viewCount": 603000,
+          "viewCount": 604000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -6245,7 +6186,7 @@
             "high": ""
           },
           "playlistPosition": 17,
-          "viewCount": 180000,
+          "viewCount": 181000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -7288,7 +7229,7 @@
             "high": ""
           },
           "playlistPosition": 39,
-          "viewCount": 792000,
+          "viewCount": 794000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -7795,7 +7736,7 @@
             "high": ""
           },
           "playlistPosition": 42,
-          "viewCount": 594000,
+          "viewCount": 595000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -8159,7 +8100,7 @@
             "high": ""
           },
           "playlistPosition": 44,
-          "viewCount": 921000,
+          "viewCount": 923000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -8523,7 +8464,7 @@
             "high": ""
           },
           "playlistPosition": 46,
-          "viewCount": 400000,
+          "viewCount": 401000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -9318,7 +9259,7 @@
             "high": ""
           },
           "playlistPosition": 21,
-          "viewCount": 94000,
+          "viewCount": 95000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -9476,7 +9417,7 @@
             "high": ""
           },
           "playlistPosition": 52,
-          "viewCount": 811000,
+          "viewCount": 812000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -10920,7 +10861,7 @@
             "high": ""
           },
           "playlistPosition": 36,
-          "viewCount": 134000,
+          "viewCount": 135000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -11292,7 +11233,7 @@
             "high": ""
           },
           "playlistPosition": 38,
-          "viewCount": 998000,
+          "viewCount": 999000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -11609,7 +11550,7 @@
             "high": ""
           },
           "playlistPosition": 63,
-          "viewCount": 794000,
+          "viewCount": 795000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -11762,29 +11703,23 @@
       }
     },
     {
-      "id": "song_フロムトーキョー",
-      "sekaiMusicId": 130,
-      "title": "フロムトーキョー",
-      "titleJp": "フロムトーキョー",
+      "id": "song_From Tokyo",
+      "sekaiMusicId": null,
+      "title": "From Tokyo",
+      "titleJp": "From Tokyo",
       "titleRomaji": null,
       "titleEn": null,
       "aliases": [],
       "creators": {},
       "classification": {
-        "units": [
-          "Virtual Singer",
-          "Leo/need"
-        ],
+        "units": [],
         "virtualSingers": [
           "初音ミク"
         ],
-        "category": "original",
-        "mvType": "mv",
+        "category": "cover",
+        "mvType": null,
         "tags": [
-          "游戏3D MV",
           "官方MV",
-          "Virtual Singer",
-          "Leo/need",
           "初音ミク"
         ]
       },
@@ -11793,18 +11728,7 @@
         "youtubeUploadDate": null,
         "originalReleaseDate": null
       },
-      "gameData": {
-        "difficulty": {
-          "easy": null,
-          "normal": null,
-          "hard": null,
-          "expert": null,
-          "master": null
-        },
-        "duration": null,
-        "bpm": null,
-        "publishedAt": "2021-07-07 22:05:00"
-      },
+      "gameData": {},
       "videos": [
         {
           "type": "official_2dmv",
@@ -11812,12 +11736,12 @@
           "version": {
             "base": "sekai",
             "special": [],
-            "label": "Leo/need",
+            "label": "SEKAI ver",
             "source": "manual_override"
           },
           "videoId": "G-WN0ab-9ZI",
           "url": "https://www.youtube.com/watch?v=G-WN0ab-9ZI",
-          "title": "フロムトーキョー / Leo/need × 初音ミク",
+          "title": "From Tokyo / Leo/need × Hatsune Miku",
           "description": "",
           "channelTitle": "プロジェクトセカイ カラフルステージ! feat. 初音ミク",
           "channelId": "UCdMGYXL38w6htx6Yf9YJa-w",
@@ -11828,7 +11752,7 @@
             "high": ""
           },
           "playlistPosition": 64,
-          "viewCount": 949000,
+          "viewCount": 950000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -11864,35 +11788,105 @@
             "unparsedLines": [],
             "unknownRoleLines": []
           }
+        }
+      ],
+      "staffSummary": {
+        "illustrators": [],
+        "pvCreators": [],
+        "otherRoles": {
+          "illustrationAnimation": [],
+          "lyricDesign": [],
+          "animation": [],
+          "design": [],
+          "cg3d": [],
+          "direction": [],
+          "storyboard": [],
+          "compositing": [],
+          "editing": [],
+          "production": [],
+          "productionSupport": [],
+          "lyricist": [],
+          "composer": [],
+          "arranger": [],
+          "vocalist": [],
+          "musician": [],
+          "mixing": [],
+          "mastering": [],
+          "vocalEdit": [],
+          "musicProduction": [],
+          "unknown": []
         },
+        "allContributors": []
+      },
+      "performerSummary": {
+        "performers": []
+      },
+      "videoVersionSummary": {
+        "bases": [
+          "sekai"
+        ],
+        "special": [],
+        "labels": [
+          "SEKAI ver"
+        ]
+      }
+    },
+    {
+      "id": "song_Drunkenness",
+      "sekaiMusicId": null,
+      "title": "Drunkenness",
+      "titleJp": "Drunkenness",
+      "titleRomaji": null,
+      "titleEn": null,
+      "aliases": [],
+      "creators": {},
+      "classification": {
+        "units": [],
+        "virtualSingers": [
+          "MEIKO"
+        ],
+        "category": "cover",
+        "mvType": null,
+        "tags": [
+          "官方MV",
+          "MEIKO"
+        ]
+      },
+      "dates": {
+        "sekaiReleaseDate": null,
+        "youtubeUploadDate": null,
+        "originalReleaseDate": null
+      },
+      "gameData": {},
+      "videos": [
         {
-          "type": "original_mv",
-          "variant": "original_version",
+          "type": "official_2dmv",
+          "variant": "unit_version",
           "version": {
-            "base": "original",
+            "base": "sekai",
             "special": [],
-            "label": "本家",
+            "label": "SEKAI ver",
             "source": "manual_override"
           },
-          "videoId": "mMiLWxuffdQ",
-          "url": "https://www.youtube.com/watch?v=mMiLWxuffdQ",
-          "title": "フロムトーキョー / 初音ミク - Music Video (From Tokyo / Hatsune Miku)",
+          "videoId": "TExe8q822cs",
+          "url": "https://www.youtube.com/watch?v=TExe8q822cs",
+          "title": "Drunkenness / Vivid BAD SQUAD × MEIKO",
           "description": "",
-          "channelTitle": "夏代孝明-夏と彗星",
-          "channelId": "UCf0XAjyzbtPHJBhZB1SwFLQ",
+          "channelTitle": "プロジェクトセカイ カラフルステージ! feat. 初音ミク",
+          "channelId": "UCdMGYXL38w6htx6Yf9YJa-w",
           "uploadDate": "",
           "thumbnails": {
             "default": "",
             "medium": "",
             "high": ""
           },
-          "playlistPosition": 154,
-          "viewCount": 5400000,
+          "playlistPosition": 65,
+          "viewCount": 1100000,
           "likeCount": 0,
-          "sourceKey": "commissioned_original_mv",
-          "sourceName": "书下曲本家 MV Playlist",
+          "sourceKey": "official_2dmv",
+          "sourceName": "官方 2DMV Playlist",
           "sourceKind": "playlist",
-          "sourceUrl": "https://www.youtube.com/playlist?list=PLiFNg5fXiX32p4RMMDCUpjVEwXOnqyTj_",
+          "sourceUrl": "https://www.youtube.com/playlist?list=PLiFNg5fXiX32G3fNBC7U02t19zVkHAmdD",
           "staff": {
             "illustrators": [],
             "pvCreators": [],
@@ -11922,15 +11916,6 @@
             "contributors": [],
             "unparsedLines": [],
             "unknownRoleLines": []
-          },
-          "performerExtraction": {
-            "performers": [
-              "初音ミク"
-            ],
-            "source": "title_separator",
-            "confidence": "medium",
-            "matchedText": "Hatsune Miku)",
-            "needsReview": false
           }
         }
       ],
@@ -11963,45 +11948,40 @@
         "allContributors": []
       },
       "performerSummary": {
-        "performers": [
-          "初音ミク"
-        ]
+        "performers": []
       },
       "videoVersionSummary": {
         "bases": [
-          "sekai",
-          "original"
+          "sekai"
         ],
         "special": [],
         "labels": [
-          "本家",
-          "Leo/need",
-          "游戏3D MV"
+          "SEKAI ver"
         ]
       }
     },
     {
-      "id": "song_サヨナラ天国また来て地獄",
-      "sekaiMusicId": 649,
-      "title": "サヨナラ天国また来て地獄",
-      "titleJp": "サヨナラ天国また来て地獄",
+      "id": "song_Goodbye",
+      "sekaiMusicId": 228,
+      "title": "Goodbye",
+      "titleJp": "Goodbye",
       "titleRomaji": null,
       "titleEn": null,
       "aliases": [],
       "creators": {},
       "classification": {
         "units": [
-          "ワンダショ"
+          "Virtual Singer"
         ],
         "virtualSingers": [
           "初音ミク"
         ],
-        "category": "original",
+        "category": "cover",
         "mvType": "mv",
         "tags": [
           "游戏3D MV",
           "官方MV",
-          "ワンダショ",
+          "Virtual Singer",
           "初音ミク"
         ]
       },
@@ -12020,7 +12000,7 @@
         },
         "duration": null,
         "bpm": null,
-        "publishedAt": "2025-08-30 15:00:00"
+        "publishedAt": "2023-02-01 15:00:00"
       },
       "videos": [
         {
@@ -12029,12 +12009,12 @@
           "version": {
             "base": "sekai",
             "special": [],
-            "label": "ワンダショ",
+            "label": "SEKAI ver",
             "source": "manual_override"
           },
           "videoId": "KKxPzUTQJ3Y",
           "url": "https://www.youtube.com/watch?v=KKxPzUTQJ3Y",
-          "title": "サヨナラ天国また来て地獄 / ワンダーランズ×ショウタイム × 初音ミク",
+          "title": "Goodbye Heaven, Come Back to Hell / Wonderlands x Showtime x Hatsune Miku",
           "description": "",
           "channelTitle": "プロジェクトセカイ カラフルステージ! feat. 初音ミク",
           "channelId": "UCdMGYXL38w6htx6Yf9YJa-w",
@@ -12081,74 +12061,6 @@
             "unparsedLines": [],
             "unknownRoleLines": []
           }
-        },
-        {
-          "type": "original_mv",
-          "variant": "original_version",
-          "version": {
-            "base": "original",
-            "special": [],
-            "label": "本家",
-            "source": "manual_override"
-          },
-          "videoId": "0GnVdv2q3jM",
-          "url": "https://www.youtube.com/watch?v=0GnVdv2q3jM",
-          "title": "サヨナラ天国また来て地獄 / 初音ミク",
-          "description": "",
-          "channelTitle": "john / TOOBOE",
-          "channelId": "UC9rPALOT-ZVc7VEXATYSNCA",
-          "uploadDate": "",
-          "thumbnails": {
-            "default": "",
-            "medium": "",
-            "high": ""
-          },
-          "playlistPosition": 41,
-          "viewCount": 510000,
-          "likeCount": 0,
-          "sourceKey": "commissioned_original_mv",
-          "sourceName": "书下曲本家 MV Playlist",
-          "sourceKind": "playlist",
-          "sourceUrl": "https://www.youtube.com/playlist?list=PLiFNg5fXiX32p4RMMDCUpjVEwXOnqyTj_",
-          "staff": {
-            "illustrators": [],
-            "pvCreators": [],
-            "otherRoles": {
-              "illustrationAnimation": [],
-              "lyricDesign": [],
-              "animation": [],
-              "design": [],
-              "cg3d": [],
-              "direction": [],
-              "storyboard": [],
-              "compositing": [],
-              "editing": [],
-              "production": [],
-              "productionSupport": [],
-              "lyricist": [],
-              "composer": [],
-              "arranger": [],
-              "vocalist": [],
-              "musician": [],
-              "mixing": [],
-              "mastering": [],
-              "vocalEdit": [],
-              "musicProduction": [],
-              "unknown": []
-            },
-            "contributors": [],
-            "unparsedLines": [],
-            "unknownRoleLines": []
-          },
-          "performerExtraction": {
-            "performers": [
-              "初音ミク"
-            ],
-            "source": "title_separator",
-            "confidence": "medium",
-            "matchedText": "初音ミク",
-            "needsReview": false
-          }
         }
       ],
       "staffSummary": {
@@ -12180,45 +12092,37 @@
         "allContributors": []
       },
       "performerSummary": {
-        "performers": [
-          "初音ミク"
-        ]
+        "performers": []
       },
       "videoVersionSummary": {
         "bases": [
-          "sekai",
-          "original"
+          "sekai"
         ],
         "special": [],
         "labels": [
-          "本家",
-          "ワンダショ",
+          "SEKAI ver",
           "游戏3D MV"
         ]
       }
     },
     {
-      "id": "song_飾って",
-      "sekaiMusicId": 572,
-      "title": "飾って",
-      "titleJp": "飾って",
+      "id": "song_Decorate",
+      "sekaiMusicId": null,
+      "title": "Decorate",
+      "titleJp": "Decorate",
       "titleRomaji": null,
       "titleEn": null,
       "aliases": [],
       "creators": {},
       "classification": {
-        "units": [
-          "25時、ナイトコードで。"
-        ],
+        "units": [],
         "virtualSingers": [
           "鏡音レン"
         ],
-        "category": "original",
-        "mvType": "mv",
+        "category": "cover",
+        "mvType": null,
         "tags": [
-          "游戏3D MV",
           "官方MV",
-          "25時、ナイトコードで。",
           "鏡音レン"
         ]
       },
@@ -12227,18 +12131,7 @@
         "youtubeUploadDate": null,
         "originalReleaseDate": null
       },
-      "gameData": {
-        "difficulty": {
-          "easy": null,
-          "normal": null,
-          "hard": null,
-          "expert": null,
-          "master": null
-        },
-        "duration": null,
-        "bpm": null,
-        "publishedAt": "2025-08-28 22:05:00"
-      },
+      "gameData": {},
       "videos": [
         {
           "type": "official_2dmv",
@@ -12246,12 +12139,12 @@
           "version": {
             "base": "sekai",
             "special": [],
-            "label": "25時、ナイトコードで。",
+            "label": "SEKAI ver",
             "source": "manual_override"
           },
           "videoId": "ab3ku_Zv7Jo",
           "url": "https://www.youtube.com/watch?v=ab3ku_Zv7Jo",
-          "title": "飾って / 25時、ナイトコードで。 × 鏡音レン",
+          "title": "Decorate / 25 o'clock, Night Code de. × Kagamine Len",
           "description": "",
           "channelTitle": "プロジェクトセカイ カラフルステージ! feat. 初音ミク",
           "channelId": "UCdMGYXL38w6htx6Yf9YJa-w",
@@ -12298,74 +12191,6 @@
             "unparsedLines": [],
             "unknownRoleLines": []
           }
-        },
-        {
-          "type": "original_mv",
-          "variant": "original_version",
-          "version": {
-            "base": "original",
-            "special": [],
-            "label": "本家",
-            "source": "manual_override"
-          },
-          "videoId": "y8sa2X_aZXQ",
-          "url": "https://www.youtube.com/watch?v=y8sa2X_aZXQ",
-          "title": "大沼パセリ -  飾って / Parsley Onuma - Embellish",
-          "description": "",
-          "channelTitle": "大沼パセリ",
-          "channelId": "UCiOOc3UicP_PG1_F2NPs2Ig",
-          "uploadDate": "",
-          "thumbnails": {
-            "default": "",
-            "medium": "",
-            "high": ""
-          },
-          "playlistPosition": 40,
-          "viewCount": 395000,
-          "likeCount": 0,
-          "sourceKey": "commissioned_original_mv",
-          "sourceName": "书下曲本家 MV Playlist",
-          "sourceKind": "playlist",
-          "sourceUrl": "https://www.youtube.com/playlist?list=PLiFNg5fXiX32p4RMMDCUpjVEwXOnqyTj_",
-          "staff": {
-            "illustrators": [],
-            "pvCreators": [],
-            "otherRoles": {
-              "illustrationAnimation": [],
-              "lyricDesign": [],
-              "animation": [],
-              "design": [],
-              "cg3d": [],
-              "direction": [],
-              "storyboard": [],
-              "compositing": [],
-              "editing": [],
-              "production": [],
-              "productionSupport": [],
-              "lyricist": [],
-              "composer": [],
-              "arranger": [],
-              "vocalist": [],
-              "musician": [],
-              "mixing": [],
-              "mastering": [],
-              "vocalEdit": [],
-              "musicProduction": [],
-              "unknown": []
-            },
-            "contributors": [],
-            "unparsedLines": [],
-            "unknownRoleLines": []
-          },
-          "performerExtraction": {
-            "performers": [
-              "Parsley Onuma - Embellish"
-            ],
-            "source": "title_separator",
-            "confidence": "medium",
-            "matchedText": "Parsley Onuma - Embellish",
-            "needsReview": false
-          }
         }
       ],
       "staffSummary": {
@@ -12397,20 +12222,15 @@
         "allContributors": []
       },
       "performerSummary": {
-        "performers": [
-          "Parsley Onuma - Embellish"
-        ]
+        "performers": []
       },
       "videoVersionSummary": {
         "bases": [
-          "sekai",
-          "original"
+          "sekai"
         ],
         "special": [],
         "labels": [
-          "本家",
-          "25時、ナイトコードで。",
-          "游戏3D MV"
+          "SEKAI ver"
         ]
       }
     },
@@ -12847,7 +12667,7 @@
             "high": ""
           },
           "playlistPosition": 70,
-          "viewCount": 839000,
+          "viewCount": 840000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -13053,7 +12873,7 @@
             "high": ""
           },
           "playlistPosition": 33,
-          "viewCount": 647000,
+          "viewCount": 648000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -13491,7 +13311,7 @@
             "high": ""
           },
           "playlistPosition": 42,
-          "viewCount": 719000,
+          "viewCount": 720000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -13651,7 +13471,7 @@
             "high": ""
           },
           "playlistPosition": 74,
-          "viewCount": 880000,
+          "viewCount": 881000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -14291,7 +14111,7 @@
             "high": ""
           },
           "playlistPosition": 46,
-          "viewCount": 575000,
+          "viewCount": 576000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -15772,7 +15592,7 @@
             "high": ""
           },
           "playlistPosition": 85,
-          "viewCount": 517000,
+          "viewCount": 518000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -15831,7 +15651,7 @@
             "high": ""
           },
           "playlistPosition": 80,
-          "viewCount": 361000,
+          "viewCount": 362000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -16560,7 +16380,7 @@
             "high": ""
           },
           "playlistPosition": 172,
-          "viewCount": 527000,
+          "viewCount": 528000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -17821,7 +17641,7 @@
             "high": ""
           },
           "playlistPosition": 56,
-          "viewCount": 866000,
+          "viewCount": 867000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -19470,7 +19290,7 @@
             "high": ""
           },
           "playlistPosition": 29,
-          "viewCount": 636000,
+          "viewCount": 637000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -20272,7 +20092,7 @@
             "high": ""
           },
           "playlistPosition": 53,
-          "viewCount": 202000,
+          "viewCount": 203000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -20432,7 +20252,7 @@
             "high": ""
           },
           "playlistPosition": 115,
-          "viewCount": 4200000,
+          "viewCount": 4300000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -21981,7 +21801,7 @@
             "high": ""
           },
           "playlistPosition": 124,
-          "viewCount": 8400000,
+          "viewCount": 8500000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -22259,7 +22079,7 @@
             "high": ""
           },
           "playlistPosition": 59,
-          "viewCount": 1800000,
+          "viewCount": 1900000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -24156,7 +23976,7 @@
             "high": ""
           },
           "playlistPosition": 72,
-          "viewCount": 815000,
+          "viewCount": 816000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -24675,7 +24495,7 @@
             "high": ""
           },
           "playlistPosition": 75,
-          "viewCount": 741000,
+          "viewCount": 742000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -31356,7 +31176,7 @@
             "high": ""
           },
           "playlistPosition": 109,
-          "viewCount": 386000,
+          "viewCount": 387000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -31807,7 +31627,7 @@
             "high": ""
           },
           "playlistPosition": 179,
-          "viewCount": 895000,
+          "viewCount": 896000,
           "likeCount": 0,
           "sourceKey": "official_2dmv",
           "sourceName": "官方 2DMV Playlist",
@@ -49875,7 +49695,7 @@
             "high": ""
           },
           "playlistPosition": 0,
-          "viewCount": 215000,
+          "viewCount": 224000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -50015,7 +49835,7 @@
             "high": ""
           },
           "playlistPosition": 2,
-          "viewCount": 275000,
+          "viewCount": 277000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -50157,7 +49977,7 @@
             "high": ""
           },
           "playlistPosition": 3,
-          "viewCount": 376000,
+          "viewCount": 378000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -50297,7 +50117,7 @@
             "high": ""
           },
           "playlistPosition": 5,
-          "viewCount": 836000,
+          "viewCount": 839000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -50452,7 +50272,7 @@
             "high": ""
           },
           "playlistPosition": 6,
-          "viewCount": 827000,
+          "viewCount": 830000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -50593,7 +50413,7 @@
             "high": ""
           },
           "playlistPosition": 7,
-          "viewCount": 493000,
+          "viewCount": 494000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -51234,6 +51054,315 @@
             "source": "title_feat",
             "confidence": "high",
             "matchedText": "feat. 初音ミク 【プロジェクトセカイChampionship 2025】【MV】",
+            "needsReview": false
+          }
+        }
+      ],
+      "staffSummary": {
+        "illustrators": [],
+        "pvCreators": [],
+        "otherRoles": {
+          "illustrationAnimation": [],
+          "lyricDesign": [],
+          "animation": [],
+          "design": [],
+          "cg3d": [],
+          "direction": [],
+          "storyboard": [],
+          "compositing": [],
+          "editing": [],
+          "production": [],
+          "productionSupport": [],
+          "lyricist": [],
+          "composer": [],
+          "arranger": [],
+          "vocalist": [],
+          "musician": [],
+          "mixing": [],
+          "mastering": [],
+          "vocalEdit": [],
+          "musicProduction": [],
+          "unknown": []
+        },
+        "allContributors": []
+      },
+      "performerSummary": {
+        "performers": [
+          "初音ミク"
+        ]
+      },
+      "videoVersionSummary": {
+        "bases": [
+          "original"
+        ],
+        "special": [],
+        "labels": [
+          "本家",
+          "游戏3D MV"
+        ]
+      }
+    },
+    {
+      "id": "song_飾って",
+      "sekaiMusicId": 572,
+      "title": "飾って",
+      "titleJp": "飾って",
+      "titleRomaji": null,
+      "titleEn": null,
+      "aliases": [],
+      "creators": {},
+      "classification": {
+        "units": [
+          "25時、ナイトコードで。"
+        ],
+        "virtualSingers": [],
+        "category": "original",
+        "mvType": "mv",
+        "tags": [
+          "游戏3D MV",
+          "官方MV",
+          "25時、ナイトコードで。"
+        ]
+      },
+      "dates": {
+        "sekaiReleaseDate": null,
+        "youtubeUploadDate": null,
+        "originalReleaseDate": null
+      },
+      "gameData": {
+        "difficulty": {
+          "easy": null,
+          "normal": null,
+          "hard": null,
+          "expert": null,
+          "master": null
+        },
+        "duration": null,
+        "bpm": null,
+        "publishedAt": "2025-08-28 22:05:00"
+      },
+      "videos": [
+        {
+          "type": "original_mv",
+          "variant": "original_version",
+          "version": {
+            "base": "original",
+            "special": [],
+            "label": "本家",
+            "source": "manual_override"
+          },
+          "videoId": "y8sa2X_aZXQ",
+          "url": "https://www.youtube.com/watch?v=y8sa2X_aZXQ",
+          "title": "大沼パセリ -  飾って / Parsley Onuma - Embellish",
+          "description": "",
+          "channelTitle": "大沼パセリ",
+          "channelId": "UCiOOc3UicP_PG1_F2NPs2Ig",
+          "uploadDate": "",
+          "thumbnails": {
+            "default": "",
+            "medium": "",
+            "high": ""
+          },
+          "playlistPosition": 40,
+          "viewCount": 395000,
+          "likeCount": 0,
+          "sourceKey": "commissioned_original_mv",
+          "sourceName": "书下曲本家 MV Playlist",
+          "sourceKind": "playlist",
+          "sourceUrl": "https://www.youtube.com/playlist?list=PLiFNg5fXiX32p4RMMDCUpjVEwXOnqyTj_",
+          "staff": {
+            "illustrators": [],
+            "pvCreators": [],
+            "otherRoles": {
+              "illustrationAnimation": [],
+              "lyricDesign": [],
+              "animation": [],
+              "design": [],
+              "cg3d": [],
+              "direction": [],
+              "storyboard": [],
+              "compositing": [],
+              "editing": [],
+              "production": [],
+              "productionSupport": [],
+              "lyricist": [],
+              "composer": [],
+              "arranger": [],
+              "vocalist": [],
+              "musician": [],
+              "mixing": [],
+              "mastering": [],
+              "vocalEdit": [],
+              "musicProduction": [],
+              "unknown": []
+            },
+            "contributors": [],
+            "unparsedLines": [],
+            "unknownRoleLines": []
+          },
+          "performerExtraction": {
+            "performers": [
+              "Parsley Onuma - Embellish"
+            ],
+            "source": "title_separator",
+            "confidence": "medium",
+            "matchedText": "Parsley Onuma - Embellish",
+            "needsReview": false
+          }
+        }
+      ],
+      "staffSummary": {
+        "illustrators": [],
+        "pvCreators": [],
+        "otherRoles": {
+          "illustrationAnimation": [],
+          "lyricDesign": [],
+          "animation": [],
+          "design": [],
+          "cg3d": [],
+          "direction": [],
+          "storyboard": [],
+          "compositing": [],
+          "editing": [],
+          "production": [],
+          "productionSupport": [],
+          "lyricist": [],
+          "composer": [],
+          "arranger": [],
+          "vocalist": [],
+          "musician": [],
+          "mixing": [],
+          "mastering": [],
+          "vocalEdit": [],
+          "musicProduction": [],
+          "unknown": []
+        },
+        "allContributors": []
+      },
+      "performerSummary": {
+        "performers": [
+          "Parsley Onuma - Embellish"
+        ]
+      },
+      "videoVersionSummary": {
+        "bases": [
+          "original"
+        ],
+        "special": [],
+        "labels": [
+          "本家",
+          "游戏3D MV"
+        ]
+      }
+    },
+    {
+      "id": "song_サヨナラ天国また来て地獄",
+      "sekaiMusicId": 649,
+      "title": "サヨナラ天国また来て地獄",
+      "titleJp": "サヨナラ天国また来て地獄",
+      "titleRomaji": null,
+      "titleEn": null,
+      "aliases": [],
+      "creators": {},
+      "classification": {
+        "units": [
+          "ワンダショ"
+        ],
+        "virtualSingers": [
+          "初音ミク"
+        ],
+        "category": "original",
+        "mvType": "mv",
+        "tags": [
+          "游戏3D MV",
+          "官方MV",
+          "ワンダショ",
+          "初音ミク"
+        ]
+      },
+      "dates": {
+        "sekaiReleaseDate": null,
+        "youtubeUploadDate": null,
+        "originalReleaseDate": null
+      },
+      "gameData": {
+        "difficulty": {
+          "easy": null,
+          "normal": null,
+          "hard": null,
+          "expert": null,
+          "master": null
+        },
+        "duration": null,
+        "bpm": null,
+        "publishedAt": "2025-08-30 15:00:00"
+      },
+      "videos": [
+        {
+          "type": "original_mv",
+          "variant": "original_version",
+          "version": {
+            "base": "original",
+            "special": [],
+            "label": "本家",
+            "source": "manual_override"
+          },
+          "videoId": "0GnVdv2q3jM",
+          "url": "https://www.youtube.com/watch?v=0GnVdv2q3jM",
+          "title": "サヨナラ天国また来て地獄 / 初音ミク",
+          "description": "",
+          "channelTitle": "john / TOOBOE",
+          "channelId": "UC9rPALOT-ZVc7VEXATYSNCA",
+          "uploadDate": "",
+          "thumbnails": {
+            "default": "",
+            "medium": "",
+            "high": ""
+          },
+          "playlistPosition": 41,
+          "viewCount": 510000,
+          "likeCount": 0,
+          "sourceKey": "commissioned_original_mv",
+          "sourceName": "书下曲本家 MV Playlist",
+          "sourceKind": "playlist",
+          "sourceUrl": "https://www.youtube.com/playlist?list=PLiFNg5fXiX32p4RMMDCUpjVEwXOnqyTj_",
+          "staff": {
+            "illustrators": [],
+            "pvCreators": [],
+            "otherRoles": {
+              "illustrationAnimation": [],
+              "lyricDesign": [],
+              "animation": [],
+              "design": [],
+              "cg3d": [],
+              "direction": [],
+              "storyboard": [],
+              "compositing": [],
+              "editing": [],
+              "production": [],
+              "productionSupport": [],
+              "lyricist": [],
+              "composer": [],
+              "arranger": [],
+              "vocalist": [],
+              "musician": [],
+              "mixing": [],
+              "mastering": [],
+              "vocalEdit": [],
+              "musicProduction": [],
+              "unknown": []
+            },
+            "contributors": [],
+            "unparsedLines": [],
+            "unknownRoleLines": []
+          },
+          "performerExtraction": {
+            "performers": [
+              "初音ミク"
+            ],
+            "source": "title_separator",
+            "confidence": "medium",
+            "matchedText": "初音ミク",
             "needsReview": false
           }
         }
@@ -52050,7 +52179,7 @@
             "high": ""
           },
           "playlistPosition": 70,
-          "viewCount": 823000,
+          "viewCount": 824000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -53131,7 +53260,7 @@
             "high": ""
           },
           "playlistPosition": 82,
-          "viewCount": 451000,
+          "viewCount": 452000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -53738,7 +53867,7 @@
             "high": ""
           },
           "playlistPosition": 96,
-          "viewCount": 126000,
+          "viewCount": 127000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -54478,7 +54607,7 @@
             "high": ""
           },
           "playlistPosition": 104,
-          "viewCount": 321000,
+          "viewCount": 322000,
           "likeCount": 0,
           "sourceKey": "commissioned_original_mv",
           "sourceName": "书下曲本家 MV Playlist",
@@ -56221,6 +56350,164 @@
             "source": "title_feat",
             "confidence": "high",
             "matchedText": "feat. 初音ミク",
+            "needsReview": false
+          }
+        }
+      ],
+      "staffSummary": {
+        "illustrators": [],
+        "pvCreators": [],
+        "otherRoles": {
+          "illustrationAnimation": [],
+          "lyricDesign": [],
+          "animation": [],
+          "design": [],
+          "cg3d": [],
+          "direction": [],
+          "storyboard": [],
+          "compositing": [],
+          "editing": [],
+          "production": [],
+          "productionSupport": [],
+          "lyricist": [],
+          "composer": [],
+          "arranger": [],
+          "vocalist": [],
+          "musician": [],
+          "mixing": [],
+          "mastering": [],
+          "vocalEdit": [],
+          "musicProduction": [],
+          "unknown": []
+        },
+        "allContributors": []
+      },
+      "performerSummary": {
+        "performers": [
+          "初音ミク"
+        ]
+      },
+      "videoVersionSummary": {
+        "bases": [
+          "original"
+        ],
+        "special": [],
+        "labels": [
+          "本家",
+          "游戏3D MV"
+        ]
+      }
+    },
+    {
+      "id": "song_フロムトーキョー",
+      "sekaiMusicId": 130,
+      "title": "フロムトーキョー",
+      "titleJp": "フロムトーキョー",
+      "titleRomaji": null,
+      "titleEn": null,
+      "aliases": [],
+      "creators": {},
+      "classification": {
+        "units": [
+          "Virtual Singer",
+          "Leo/need"
+        ],
+        "virtualSingers": [
+          "初音ミク"
+        ],
+        "category": "original",
+        "mvType": "mv",
+        "tags": [
+          "游戏3D MV",
+          "官方MV",
+          "Virtual Singer",
+          "Leo/need",
+          "初音ミク"
+        ]
+      },
+      "dates": {
+        "sekaiReleaseDate": null,
+        "youtubeUploadDate": null,
+        "originalReleaseDate": null
+      },
+      "gameData": {
+        "difficulty": {
+          "easy": null,
+          "normal": null,
+          "hard": null,
+          "expert": null,
+          "master": null
+        },
+        "duration": null,
+        "bpm": null,
+        "publishedAt": "2021-07-07 22:05:00"
+      },
+      "videos": [
+        {
+          "type": "original_mv",
+          "variant": "original_version",
+          "version": {
+            "base": "original",
+            "special": [],
+            "label": "本家",
+            "source": "manual_override"
+          },
+          "videoId": "mMiLWxuffdQ",
+          "url": "https://www.youtube.com/watch?v=mMiLWxuffdQ",
+          "title": "フロムトーキョー / 初音ミク - Music Video (From Tokyo / Hatsune Miku)",
+          "description": "",
+          "channelTitle": "夏代孝明-夏と彗星",
+          "channelId": "UCf0XAjyzbtPHJBhZB1SwFLQ",
+          "uploadDate": "",
+          "thumbnails": {
+            "default": "",
+            "medium": "",
+            "high": ""
+          },
+          "playlistPosition": 154,
+          "viewCount": 5400000,
+          "likeCount": 0,
+          "sourceKey": "commissioned_original_mv",
+          "sourceName": "书下曲本家 MV Playlist",
+          "sourceKind": "playlist",
+          "sourceUrl": "https://www.youtube.com/playlist?list=PLiFNg5fXiX32p4RMMDCUpjVEwXOnqyTj_",
+          "staff": {
+            "illustrators": [],
+            "pvCreators": [],
+            "otherRoles": {
+              "illustrationAnimation": [],
+              "lyricDesign": [],
+              "animation": [],
+              "design": [],
+              "cg3d": [],
+              "direction": [],
+              "storyboard": [],
+              "compositing": [],
+              "editing": [],
+              "production": [],
+              "productionSupport": [],
+              "lyricist": [],
+              "composer": [],
+              "arranger": [],
+              "vocalist": [],
+              "musician": [],
+              "mixing": [],
+              "mastering": [],
+              "vocalEdit": [],
+              "musicProduction": [],
+              "unknown": []
+            },
+            "contributors": [],
+            "unparsedLines": [],
+            "unknownRoleLines": []
+          },
+          "performerExtraction": {
+            "performers": [
+              "初音ミク"
+            ],
+            "source": "title_separator",
+            "confidence": "medium",
+            "matchedText": "Hatsune Miku)",
             "needsReview": false
           }
         }

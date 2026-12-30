@@ -1,22 +1,22 @@
 {
   "metadata": {
     "version": "1.0.0",
-    "generatedAt": "2026-12-29T05:53:16.590644",
+    "generatedAt": "2026-12-30T04:53:48.868106",
     "sources": [
       "sekai-master-db-diff-main/musics.json",
       "sekai-master-db-diff-main/musicTags.json",
       "sekai-master-db-diff-main/musicOriginals.json"
     ],
     "stats": {
-      "totalSongs": 753,
-      "songsWithOriginalVideoLink": 524,
+      "totalSongs": 760,
+      "songsWithOriginalVideoLink": 531,
       "unitBreakdown": {
-        "Leo/need": 94,
-        "MORE MORE JUMP!": 94,
-        "Vivid BAD SQUAD": 94,
-        "Wonderlands x Showtime": 94,
-        "25-ji, Nightcord de.": 92,
-        "Virtual Singer": 486
+        "Leo/need": 95,
+        "MORE MORE JUMP!": 95,
+        "Vivid BAD SQUAD": 95,
+        "Wonderlands x Showtime": 95,
+        "25-ji, Nightcord de.": 93,
+        "Virtual Singer": 488
       }
     }
   },
@@ -18476,6 +18476,31 @@
       "originalVideoLink": "https://www.youtube.com/watch?v=L5t_TkogtDM"
     },
     {
+      "id": 768,
+      "seq": 1572801,
+      "title": "骸骨楽団とリリア",
+      "pronunciation": "がいこつがくだんとりりあ",
+      "lyricist": "トーマ",
+      "composer": "トーマ",
+      "arranger": "トーマ",
+      "categories": [],
+      "publishedAt": "2027-01-03 15:00:00",
+      "releasedAt": "2011-06-18 00:00:00",
+      "isNewlyWrittenMusic": false,
+      "isFullLength": false,
+      "tags": [
+        "all",
+        "theme_park"
+      ],
+      "unitTags": [
+        "theme_park"
+      ],
+      "units": [
+        "Wonderlands x Showtime"
+      ],
+      "originalVideoLink": "https://www.nicovideo.jp/watch/sm14780909"
+    },
+    {
       "id": 769,
       "seq": 2471801,
       "title": "PERFECT GREEN。",
@@ -18499,6 +18524,31 @@
         "Vivid BAD SQUAD"
       ],
       "originalVideoLink": null
+    },
+    {
+      "id": 771,
+      "seq": 1372501,
+      "title": "クローバー♧クラブ -C♧C-",
+      "pronunciation": "くろーばーくらぶしーしー",
+      "lyricist": "ゆうゆ",
+      "composer": "ゆうゆ",
+      "arranger": "ゆうゆ",
+      "categories": [],
+      "publishedAt": "2026-12-31 15:00:00",
+      "releasedAt": "2025-04-12 00:00:00",
+      "isNewlyWrittenMusic": false,
+      "isFullLength": false,
+      "tags": [
+        "all",
+        "idol"
+      ],
+      "unitTags": [
+        "idol"
+      ],
+      "units": [
+        "MORE MORE JUMP!"
+      ],
+      "originalVideoLink": "https://www.youtube.com/watch?v=JAWrvTEPDLc"
     },
     {
       "id": 773,
@@ -19089,6 +19139,31 @@
       "originalVideoLink": "https://youtu.be/y1juHMozkOw?si=7EjJ-atAFXE8AHhD"
     },
     {
+      "id": 806,
+      "seq": 1173001,
+      "title": "テレパシ",
+      "pronunciation": "てれぱし",
+      "lyricist": "DECO*27",
+      "composer": "DECO*27",
+      "arranger": "tepe",
+      "categories": [],
+      "publishedAt": "2027-01-05 15:00:00",
+      "releasedAt": "2025-02-21 00:00:00",
+      "isNewlyWrittenMusic": false,
+      "isFullLength": false,
+      "tags": [
+        "all",
+        "vocaloid"
+      ],
+      "unitTags": [
+        "vocaloid"
+      ],
+      "units": [
+        "Virtual Singer"
+      ],
+      "originalVideoLink": "https://www.youtube.com/watch?v=c56TpxfO9q0"
+    },
+    {
       "id": 809,
       "seq": 1168901,
       "title": "敗走",
@@ -19239,6 +19314,81 @@
       "originalVideoLink": "https://youtu.be/XEvoptb8x8U?si=RA2UewZcDBbw6RVs"
     },
     {
+      "id": 821,
+      "seq": 1472701,
+      "title": "デイバイデイズ",
+      "pronunciation": "でいばいでいず",
+      "lyricist": "syudou",
+      "composer": "syudou",
+      "arranger": "syudou",
+      "categories": [],
+      "publishedAt": "2027-01-02 15:00:00",
+      "releasedAt": "2022-06-03 00:00:00",
+      "isNewlyWrittenMusic": false,
+      "isFullLength": false,
+      "tags": [
+        "all",
+        "street"
+      ],
+      "unitTags": [
+        "street"
+      ],
+      "units": [
+        "Vivid BAD SQUAD"
+      ],
+      "originalVideoLink": "https://youtu.be/p00a6QGVjP0"
+    },
+    {
+      "id": 822,
+      "seq": 1672901,
+      "title": "今はいいんだよ。",
+      "pronunciation": "いまはいいんだよ",
+      "lyricist": "MIMI",
+      "composer": "MIMI",
+      "arranger": "MIMI",
+      "categories": [],
+      "publishedAt": "2027-01-04 15:00:00",
+      "releasedAt": "2022-12-21 00:00:00",
+      "isNewlyWrittenMusic": false,
+      "isFullLength": false,
+      "tags": [
+        "all",
+        "school_refusal"
+      ],
+      "unitTags": [
+        "school_refusal"
+      ],
+      "units": [
+        "25-ji, Nightcord de."
+      ],
+      "originalVideoLink": "https://youtu.be/340OXvocRMM?si=5ap0ql1xNBmjFRm4"
+    },
+    {
+      "id": 823,
+      "seq": 1272401,
+      "title": "メンタルチェンソー",
+      "pronunciation": "めんたるちぇんそー",
+      "lyricist": "かいりきベア",
+      "composer": "かいりきベア",
+      "arranger": "かいりきベア",
+      "categories": [],
+      "publishedAt": "2026-12-30 15:00:00",
+      "releasedAt": "2021-04-03 00:00:00",
+      "isNewlyWrittenMusic": false,
+      "isFullLength": false,
+      "tags": [
+        "all",
+        "light_music_club"
+      ],
+      "unitTags": [
+        "light_music_club"
+      ],
+      "units": [
+        "Leo/need"
+      ],
+      "originalVideoLink": "https://youtu.be/HbSMzi9niVg"
+    },
+    {
       "id": 824,
       "seq": 1170501,
       "title": "Palette",
@@ -19387,6 +19537,31 @@
         "Leo/need"
       ],
       "originalVideoLink": "https://www.nicovideo.jp/watch/sm35330510?rf=nvpc&rp=watch&ra=share&rd=x"
+    },
+    {
+      "id": 832,
+      "seq": 1172601,
+      "title": "アイラ",
+      "pronunciation": "あいら",
+      "lyricist": "n-buna",
+      "composer": "n-buna",
+      "arranger": "n-buna",
+      "categories": [],
+      "publishedAt": "2027-01-01 15:00:00",
+      "releasedAt": "2015-07-08 00:00:00",
+      "isNewlyWrittenMusic": false,
+      "isFullLength": false,
+      "tags": [
+        "all",
+        "vocaloid"
+      ],
+      "unitTags": [
+        "vocaloid"
+      ],
+      "units": [
+        "Virtual Singer"
+      ],
+      "originalVideoLink": "https://www.youtube.com/watch?v=ihgrM14jrFY"
     },
     {
       "id": 837,

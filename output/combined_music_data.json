@@ -41049,6 +41049,18 @@
           }
         ],
         "assetbundleName": "se_0660_01"
+      },
+      {
+        "id": 2165,
+        "musicVocalType": "another_vocal",
+        "caption": "アナザーボーカルver.",
+        "characters": [
+          {
+            "characterType": "game_character",
+            "characterId": 14
+          }
+        ],
+        "assetbundleName": "an_0660_01"
       }
     ]
   },
@@ -44310,6 +44322,30 @@
           }
         ],
         "assetbundleName": "se_0728_01"
+      },
+      {
+        "id": 2166,
+        "musicVocalType": "another_vocal",
+        "caption": "アナザーボーカルver.",
+        "characters": [
+          {
+            "characterType": "game_character",
+            "characterId": 6
+          }
+        ],
+        "assetbundleName": "an_0728_01"
+      },
+      {
+        "id": 2167,
+        "musicVocalType": "another_vocal",
+        "caption": "アナザーボーカルver.",
+        "characters": [
+          {
+            "characterType": "game_character",
+            "characterId": 26
+          }
+        ],
+        "assetbundleName": "an_0728_02"
       }
     ]
   },
@@ -46368,6 +46404,68 @@
     ]
   },
   {
+    "id": 768,
+    "title": "骸骨楽団とリリア",
+    "creators": {
+      "creatorArtistId": 281,
+      "creatorArtistName": "トーマ",
+      "lyricist": "トーマ",
+      "composer": "トーマ",
+      "arranger": "トーマ"
+    },
+    "tags": [
+      "all",
+      "theme_park"
+    ],
+    "categories": [],
+    "songType": "cover",
+    "publishedAt": 1798956000000,
+    "releasedAt": 1308355200000,
+    "originalVideoLink": "https://www.nicovideo.jp/watch/sm14780909",
+    "vocals": [
+      {
+        "id": 1325,
+        "musicVocalType": "original_song",
+        "caption": "バーチャル・シンガーver.",
+        "characters": [
+          {
+            "characterType": "game_character",
+            "characterId": 21
+          }
+        ],
+        "assetbundleName": "vs_0768_01"
+      },
+      {
+        "id": 2171,
+        "musicVocalType": "sekai",
+        "caption": "セカイver.",
+        "characters": [
+          {
+            "characterType": "game_character",
+            "characterId": 26
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 13
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 14
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 15
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 16
+          }
+        ],
+        "assetbundleName": "se_0768_01"
+      }
+    ]
+  },
+  {
     "id": 769,
     "title": "PERFECT GREEN。",
     "creators": {
@@ -46434,6 +46532,68 @@
           }
         ],
         "assetbundleName": "se_0769_01"
+      }
+    ]
+  },
+  {
+    "id": 771,
+    "title": "クローバー♧クラブ -C♧C-",
+    "creators": {
+      "creatorArtistId": 133,
+      "creatorArtistName": "ゆうゆ",
+      "lyricist": "ゆうゆ",
+      "composer": "ゆうゆ",
+      "arranger": "ゆうゆ"
+    },
+    "tags": [
+      "all",
+      "idol"
+    ],
+    "categories": [],
+    "songType": "cover",
+    "publishedAt": 1798696800000,
+    "releasedAt": 1744416000000,
+    "originalVideoLink": "https://www.youtube.com/watch?v=JAWrvTEPDLc",
+    "vocals": [
+      {
+        "id": 1328,
+        "musicVocalType": "original_song",
+        "caption": "バーチャル・シンガーver.",
+        "characters": [
+          {
+            "characterType": "game_character",
+            "characterId": 21
+          }
+        ],
+        "assetbundleName": "vs_0771_01"
+      },
+      {
+        "id": 2169,
+        "musicVocalType": "sekai",
+        "caption": "セカイver.",
+        "characters": [
+          {
+            "characterType": "game_character",
+            "characterId": 25
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 5
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 6
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 7
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 8
+          }
+        ],
+        "assetbundleName": "se_0771_01"
       }
     ]
   },
@@ -47429,6 +47589,40 @@
     ]
   },
   {
+    "id": 806,
+    "title": "テレパシ",
+    "creators": {
+      "creatorArtistId": 4,
+      "creatorArtistName": "DECO*27",
+      "lyricist": "DECO*27",
+      "composer": "DECO*27",
+      "arranger": "tepe"
+    },
+    "tags": [
+      "all",
+      "vocaloid"
+    ],
+    "categories": [],
+    "songType": "cover",
+    "publishedAt": 1799128800000,
+    "releasedAt": 1740096000000,
+    "originalVideoLink": "https://www.youtube.com/watch?v=c56TpxfO9q0",
+    "vocals": [
+      {
+        "id": 1850,
+        "musicVocalType": "original_song",
+        "caption": "バーチャル・シンガーver.",
+        "characters": [
+          {
+            "characterType": "game_character",
+            "characterId": 21
+          }
+        ],
+        "assetbundleName": "vs_0806_01"
+      }
+    ]
+  },
+  {
     "id": 809,
     "title": "敗走",
     "creators": {
@@ -47737,6 +47931,196 @@
     ]
   },
   {
+    "id": 821,
+    "title": "デイバイデイズ",
+    "creators": {
+      "creatorArtistId": 28,
+      "creatorArtistName": "syudou",
+      "lyricist": "syudou",
+      "composer": "syudou",
+      "arranger": "syudou"
+    },
+    "tags": [
+      "all",
+      "street"
+    ],
+    "categories": [],
+    "songType": "cover",
+    "publishedAt": 1798869600000,
+    "releasedAt": 1654214400000,
+    "originalVideoLink": "https://youtu.be/p00a6QGVjP0",
+    "vocals": [
+      {
+        "id": 1865,
+        "musicVocalType": "original_song",
+        "caption": "バーチャル・シンガーver.",
+        "characters": [
+          {
+            "characterType": "game_character",
+            "characterId": 21
+          },
+          {
+            "characterType": "outside_character",
+            "characterId": 9
+          }
+        ],
+        "assetbundleName": "vs_0821_01"
+      },
+      {
+        "id": 2170,
+        "musicVocalType": "sekai",
+        "caption": "セカイver.",
+        "characters": [
+          {
+            "characterType": "game_character",
+            "characterId": 25
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 9
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 10
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 11
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 12
+          }
+        ],
+        "assetbundleName": "se_0821_01"
+      }
+    ]
+  },
+  {
+    "id": 822,
+    "title": "今はいいんだよ。",
+    "creators": {
+      "creatorArtistId": 89,
+      "creatorArtistName": "MIMI",
+      "lyricist": "MIMI",
+      "composer": "MIMI",
+      "arranger": "MIMI"
+    },
+    "tags": [
+      "all",
+      "school_refusal"
+    ],
+    "categories": [],
+    "songType": "cover",
+    "publishedAt": 1799042400000,
+    "releasedAt": 1671580800000,
+    "originalVideoLink": "https://youtu.be/340OXvocRMM?si=5ap0ql1xNBmjFRm4",
+    "vocals": [
+      {
+        "id": 1866,
+        "musicVocalType": "original_song",
+        "caption": "バーチャル・シンガーver.",
+        "characters": [
+          {
+            "characterType": "outside_character",
+            "characterId": 9
+          }
+        ],
+        "assetbundleName": "vs_0822_01"
+      },
+      {
+        "id": 2172,
+        "musicVocalType": "sekai",
+        "caption": "セカイver.",
+        "characters": [
+          {
+            "characterType": "game_character",
+            "characterId": 23
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 17
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 18
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 19
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 20
+          }
+        ],
+        "assetbundleName": "se_0822_01"
+      }
+    ]
+  },
+  {
+    "id": 823,
+    "title": "メンタルチェンソー",
+    "creators": {
+      "creatorArtistId": 81,
+      "creatorArtistName": "かいりきベア",
+      "lyricist": "かいりきベア",
+      "composer": "かいりきベア",
+      "arranger": "かいりきベア"
+    },
+    "tags": [
+      "all",
+      "light_music_club"
+    ],
+    "categories": [],
+    "songType": "cover",
+    "publishedAt": 1798610400000,
+    "releasedAt": 1617408000000,
+    "originalVideoLink": "https://youtu.be/HbSMzi9niVg",
+    "vocals": [
+      {
+        "id": 1867,
+        "musicVocalType": "original_song",
+        "caption": "バーチャル・シンガーver.",
+        "characters": [
+          {
+            "characterType": "game_character",
+            "characterId": 21
+          }
+        ],
+        "assetbundleName": "vs_0823_01"
+      },
+      {
+        "id": 2168,
+        "musicVocalType": "sekai",
+        "caption": "セカイver.",
+        "characters": [
+          {
+            "characterType": "game_character",
+            "characterId": 21
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 1
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 2
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 3
+          },
+          {
+            "characterType": "game_character",
+            "characterId": 4
+          }
+        ],
+        "assetbundleName": "se_0823_01"
+      }
+    ]
+  },
+  {
     "id": 824,
     "title": "Palette",
     "creators": {
@@ -47985,6 +48369,40 @@
           }
         ],
         "assetbundleName": "se_0830_01"
+      }
+    ]
+  },
+  {
+    "id": 832,
+    "title": "アイラ",
+    "creators": {
+      "creatorArtistId": 39,
+      "creatorArtistName": "n-buna",
+      "lyricist": "n-buna",
+      "composer": "n-buna",
+      "arranger": "n-buna"
+    },
+    "tags": [
+      "all",
+      "vocaloid"
+    ],
+    "categories": [],
+    "songType": "cover",
+    "publishedAt": 1798783200000,
+    "releasedAt": 1436313600000,
+    "originalVideoLink": "https://www.youtube.com/watch?v=ihgrM14jrFY",
+    "vocals": [
+      {
+        "id": 1876,
+        "musicVocalType": "original_song",
+        "caption": "バーチャル・シンガーver.",
+        "characters": [
+          {
+            "characterType": "outside_character",
+            "characterId": 1
+          }
+        ],
+        "assetbundleName": "vs_0832_01"
       }
     ]
   },
